@@ -1,0 +1,471 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-serif: var(--font-noto-serif-sc), "Georgia", serif;
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-surface: var(--surface);
+  --color-surface-foreground: var(--surface-foreground);
+  --color-amber: var(--amber-accent);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+}
+
+/* ─── 亮色模式：暖灰纸张质感 ─── */
+:root {
+  --radius: 0.625rem;
+  --background: #f4f1ec;
+  --foreground: #1a1814;
+  --card: #fffdf9;
+  --card-foreground: #1a1814;
+  --popover: #fffdf9;
+  --popover-foreground: #1a1814;
+  --primary: #1a1814;
+  --primary-foreground: #f4f1ec;
+  --secondary: #ece8e1;
+  --secondary-foreground: #1a1814;
+  --muted: #ece8e1;
+  --muted-foreground: #78716c;
+  --accent: #e8e4dc;
+  --accent-foreground: #1a1814;
+  --destructive: #dc4a3f;
+  --border: #ddd8d0;
+  --input: #ddd8d0;
+  --ring: #a8a29e;
+  --chart-1: #c2654a;
+  --chart-2: #4a8c6a;
+  --chart-3: #2e6b8a;
+  --chart-4: #c49a3c;
+  --chart-5: #8b6bb5;
+  --sidebar: #faf8f5;
+  --sidebar-foreground: #1a1814;
+  --sidebar-primary: #1a1814;
+  --sidebar-primary-foreground: #faf8f5;
+  --sidebar-accent: #ece8e1;
+  --sidebar-accent-foreground: #1a1814;
+  --sidebar-border: #ddd8d0;
+  --sidebar-ring: #a8a29e;
+  --surface: #ffffff;
+  --surface-foreground: #1a1814;
+  --amber-accent: #c2884a;
+}
+
+/* ─── 暗色模式：深靛蓝 + 琥珀强调 ─── */
+.dark {
+  --background: #0c0e14;
+  --foreground: #e8e4dc;
+  --card: #14161e;
+  --card-foreground: #e8e4dc;
+  --popover: #14161e;
+  --popover-foreground: #e8e4dc;
+  --primary: #e8e4dc;
+  --primary-foreground: #0c0e14;
+  --secondary: #1e2030;
+  --secondary-foreground: #e8e4dc;
+  --muted: #1e2030;
+  --muted-foreground: #8b8a94;
+  --accent: #1e2030;
+  --accent-foreground: #e8e4dc;
+  --destructive: #e75549;
+  --border: rgba(255, 255, 255, 0.08);
+  --input: rgba(255, 255, 255, 0.1);
+  --ring: #4a4e6a;
+  --chart-1: #e0915a;
+  --chart-2: #5cc49a;
+  --chart-3: #6ab4e0;
+  --chart-4: #e0c46a;
+  --chart-5: #b08ae0;
+  --sidebar: #14161e;
+  --sidebar-foreground: #e8e4dc;
+  --sidebar-primary: #e0b06a;
+  --sidebar-primary-foreground: #0c0e14;
+  --sidebar-accent: #1e2030;
+  --sidebar-accent-foreground: #e8e4dc;
+  --sidebar-border: rgba(255, 255, 255, 0.08);
+  --sidebar-ring: #4a4e6a;
+  --surface: #181a24;
+  --surface-foreground: #e8e4dc;
+  --amber-accent: #e0b06a;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* ─── 全局主题切换过渡 ─── */
+html:not(.disable-transitions) body,
+html:not(.disable-transitions) body * {
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    color 0.15s ease,
+    box-shadow 0.3s ease;
+}
+
+/* ─── 微噪点纹理叠加层 ─── */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  opacity: 0.025;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 200px 200px;
+}
+
+.dark body::before {
+  opacity: 0.04;
+}
+
+/* ─── 首页场景背景 ─── */
+.home-scene {
+  background:
+    radial-gradient(1400px 600px at 75% -100px, rgba(194, 136, 74, 0.08), transparent 55%),
+    radial-gradient(800px 400px at 20% 200px, rgba(46, 107, 138, 0.05), transparent 50%),
+    var(--background);
+}
+
+.dark .home-scene {
+  background:
+    radial-gradient(1400px 600px at 75% -100px, rgba(224, 176, 106, 0.06), transparent 55%),
+    radial-gradient(800px 400px at 20% 200px, rgba(74, 78, 106, 0.08), transparent 50%),
+    var(--background);
+}
+
+/* ─── 公告跑马灯 ─── */
+.announcement-marquee {
+  min-width: 0;
+  overflow: hidden;
+  mask-image: linear-gradient(to right, transparent, black 6%, black 94%, transparent);
+}
+
+.announcement-track {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  white-space: nowrap;
+  animation: marquee-x 18s linear infinite;
+}
+
+/* ─── Hero 高光扫光 ─── */
+.home-hero-visual::after {
+  pointer-events: none;
+  position: absolute;
+  inset: -40% auto auto -20%;
+  height: 180%;
+  width: 60%;
+  content: "";
+  background: linear-gradient(120deg, transparent, rgb(255 255 255 / 20%), transparent);
+  animation: hero-shimmer 7s ease-in-out infinite;
+}
+
+/* ─── 技术图块浮动 ─── */
+.home-tech-tile {
+  transition:
+    transform 280ms cubic-bezier(0.34, 1.56, 0.64, 1),
+    box-shadow 280ms ease;
+  animation: tile-float 4.8s ease-in-out infinite;
+}
+
+.home-tech-tile:hover {
+  transform: translateY(-6px) scale(1.04);
+  box-shadow:
+    0 14px 24px rgb(22 22 22 / 12%),
+    0 0 0 1px rgb(0 0 0 / 4%);
+}
+
+.dark .home-tech-tile:hover {
+  box-shadow:
+    0 14px 24px rgb(0 0 0 / 50%),
+    0 0 0 1px rgb(255 255 255 / 5%);
+}
+
+/* ─── 话题胶囊 ─── */
+.home-topic-pill {
+  transition:
+    transform 220ms cubic-bezier(0.34, 1.56, 0.64, 1),
+    background-color 220ms ease,
+    color 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.home-topic-pill:hover {
+  transform: translateY(-2px);
+}
+
+/* ─── 文章卡片悬浮 ─── */
+.home-post-card {
+  transition:
+    transform 260ms ease,
+    box-shadow 260ms ease;
+}
+
+.home-post-card:hover {
+  box-shadow:
+    0 20px 40px rgb(23 23 23 / 8%),
+    0 0 0 1px rgb(0 0 0 / 3%);
+}
+
+.dark .home-post-card:hover {
+  box-shadow:
+    0 20px 40px rgb(0 0 0 / 50%),
+    0 0 0 1px rgb(255 255 255 / 5%);
+}
+
+.home-post-banner {
+  transition: transform 450ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.home-post-card:hover .home-post-banner {
+  transform: scale(1.04);
+}
+
+/* ─── 通用 reveal 动效 ─── */
+.motion-reveal {
+  opacity: 0;
+  transform: translateY(18px);
+}
+
+.motion-reveal.is-visible {
+  animation: reveal-up 650ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* ─── 页面级 reveal（子页面使用） ─── */
+.page-reveal {
+  animation: page-enter 600ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* ─── 卡片内 hover 发光效果（暗色模式） ─── */
+.card-glow {
+  position: relative;
+  overflow: hidden;
+}
+
+.dark .card-glow::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  background: radial-gradient(
+    600px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+    rgba(224, 176, 106, 0.04),
+    transparent 40%
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+.dark .card-glow:hover::before {
+  opacity: 1;
+}
+
+/* ─── 关键帧 ─── */
+@keyframes marquee-x {
+  from {
+    transform: translateX(0%);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes hero-shimmer {
+  0%,
+  100% {
+    transform: translateX(0) rotate(12deg);
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  60% {
+    transform: translateX(230%) rotate(12deg);
+    opacity: 0.85;
+  }
+}
+
+@keyframes tile-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes pulse-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(224, 176, 106, 0);
+  }
+  50% {
+    box-shadow: 0 0 20px 4px rgba(224, 176, 106, 0.15);
+  }
+}
+
+/* ─── 文章详情页场景背景 ─── */
+.article-scene {
+  background:
+    radial-gradient(1200px 500px at 50% -80px, rgba(46, 107, 138, 0.07), transparent 55%),
+    radial-gradient(600px 300px at 80% 300px, rgba(194, 136, 74, 0.05), transparent 50%),
+    var(--background);
+}
+
+.dark .article-scene {
+  background:
+    radial-gradient(1200px 500px at 50% -80px, rgba(74, 78, 106, 0.08), transparent 55%),
+    radial-gradient(600px 300px at 80% 300px, rgba(224, 176, 106, 0.04), transparent 50%),
+    var(--background);
+}
+
+/* ─── 文章 Banner 扫光效果 ─── */
+.article-banner {
+  position: relative;
+  overflow: hidden;
+}
+
+.article-banner::after {
+  pointer-events: none;
+  position: absolute;
+  inset: -40% auto auto -20%;
+  height: 180%;
+  width: 60%;
+  content: "";
+  background: linear-gradient(120deg, transparent, rgb(255 255 255 / 15%), transparent);
+  animation: hero-shimmer 8s ease-in-out infinite;
+}
+
+/* ─── 文章 TOC 目录项 ─── */
+.article-toc-item {
+  transition:
+    background-color 200ms ease,
+    color 200ms ease,
+    transform 200ms ease;
+}
+
+.article-toc-item:hover {
+  transform: translateX(2px);
+}
+
+/* ─── 文章上下篇导航卡片 ─── */
+.article-nav-card {
+  transition:
+    transform 260ms ease,
+    box-shadow 260ms ease,
+    border-color 260ms ease;
+}
+
+.article-nav-card:hover {
+  transform: translateY(-2px);
+}
+
+/* ─── 文章推荐卡片 ─── */
+.article-related-card {
+  transition:
+    transform 260ms ease,
+    box-shadow 260ms ease;
+}
+
+.article-related-card:hover {
+  transform: translateY(-3px);
+}
+
+.dark .article-related-card:hover {
+  box-shadow:
+    0 16px 32px rgb(0 0 0 / 40%),
+    0 0 0 1px rgb(255 255 255 / 5%);
+}
+
+/* ─── 点赞按钮弹跳 ─── */
+.article-like-btn:active {
+  transform: scale(0.95);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .announcement-track,
+  .home-hero-visual::after,
+  .home-tech-tile,
+  .motion-reveal {
+    animation: none !important;
+  }
+
+  .motion-reveal {
+    opacity: 1;
+    transform: none;
+  }
+
+  .page-reveal {
+    animation: none;
+  }
+}

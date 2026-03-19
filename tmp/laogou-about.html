@@ -1,0 +1,3171 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>关于页 | 神烦老狗</title>
+    <noscript>开启JavaScript才能访问本站哦~</noscript>
+    <link rel="icon" href="https://image.laogou717.com/file/image/blog/1757594391083_黑白.png" />
+    <link rel="stylesheet" href="/css/index.css?v=3.0.20" />
+    <link rel="canonical" href="https://www.laogou717.com/about/index.html" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css"
+    />
+    <!-- Feature-specific CSS-->
+    <!-- aplayer-->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css"
+    />
+    <!-- swiper-->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11.0.5/swiper-bundle.min.css"
+    />
+    <!-- fancybox ui-->
+    <!-- katex-->
+    <!-- Open Graph-->
+    <meta name="description" content="关于页" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="关于页" />
+    <meta property="og:url" content="https://www.laogou717.com/about/index.html" />
+    <meta property="og:site_name" content="神烦老狗" />
+    <meta property="og:description" content="关于页" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta
+      property="og:image"
+      content="https://image.laogou717.com/file/image/blog/1757594391083_%E9%BB%91%E7%99%BD.png"
+    />
+    <meta property="article:published_time" content="2025-09-01T14:48:25.000Z" />
+    <meta property="article:modified_time" content="2026-01-22T23:24:30.808Z" />
+    <meta property="article:author" content="神烦老狗" />
+    <meta property="article:tag" content="神烦老狗" />
+    <meta property="article:tag" content="AI" />
+    <meta property="article:tag" content="博客" />
+    <meta property="article:tag" content="创作" />
+    <meta property="article:tag" content="工具" />
+    <meta property="article:tag" content="思考" />
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:image"
+      content="https://image.laogou717.com/file/image/blog/1757594391083_%E9%BB%91%E7%99%BD.png"
+    />
+    <!-- pwa-->
+    <meta name="apple-mobile-web-app-capable" content="神烦老狗" />
+    <meta name="theme-color" content="var(--efu-main)" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="var(--efu-main)" />
+    <link
+      rel="bookmark"
+      href="https://image.laogou717.com/file/image/blog/1757594391083_黑白.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      href="https://image.laogou717.com/file/image/blog/1757594391083_黑白.png"
+      sizes="180x180"
+    />
+    <script>
+      console.log(
+        " %c Solitude %c " + "3.0.20" + " %c https://github.com/everfu/hexo-theme-solitude",
+        "background:#35495e ; padding: 1px; border-radius: 3px 0 0 3px;  color: #fff",
+        "background:#ff9a9a ; padding: 1px; border-radius: 0 3px 3px 0;  color: #fff",
+        "background:unset ; padding: 1px; border-radius: 0 3px 3px 0;  color: #fff"
+      );
+    </script>
+    <script>
+      let mdate = "7-7,9-18,12-13";
+      mdate = mdate.split(",");
+      let ndate = new Date();
+      for (let i of mdate) {
+        if (i === ndate.getMonth() + 1 + "-" + ndate.getDate()) {
+          document.documentElement.classList.add("memorial");
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="/schedule/schedule.css" />
+    <link rel="stylesheet" href="/css/custom-fonts.css" />
+    <script>
+      (() => {
+        const saveToLocal = {
+          set: function setWithExpiry(key, value, ttl) {
+            if (ttl === 0) return;
+            const now = new Date();
+            const expiryDay = ttl * 86400000;
+            const item = {
+              value: value,
+              expiry: now.getTime() + expiryDay,
+            };
+            localStorage.setItem(key, JSON.stringify(item));
+          },
+          get: function getWithExpiry(key) {
+            const itemStr = localStorage.getItem(key);
+
+            if (!itemStr) {
+              return undefined;
+            }
+            const item = JSON.parse(itemStr);
+            const now = new Date();
+
+            if (now.getTime() > item.expiry) {
+              localStorage.removeItem(key);
+              return undefined;
+            }
+            return item.value;
+          },
+        };
+        window.utils = {
+          saveToLocal: saveToLocal,
+          getCSS: (url, id = false) =>
+            new Promise((resolve, reject) => {
+              const link = document.createElement("link");
+              link.rel = "stylesheet";
+              link.href = url;
+              if (id) link.id = id;
+              link.onerror = reject;
+              link.onload = link.onreadystatechange = function () {
+                const loadState = this.readyState;
+                if (loadState && loadState !== "loaded" && loadState !== "complete") return;
+                link.onload = link.onreadystatechange = null;
+                resolve();
+              };
+              document.head.appendChild(link);
+            }),
+          getScript: (url, attr = {}) =>
+            new Promise((resolve, reject) => {
+              const script = document.createElement("script");
+              script.src = url;
+              script.async = true;
+              script.onerror = reject;
+              script.onload = script.onreadystatechange = function () {
+                const loadState = this.readyState;
+                if (loadState && loadState !== "loaded" && loadState !== "complete") return;
+                script.onload = script.onreadystatechange = null;
+                resolve();
+              };
+
+              Object.keys(attr).forEach((key) => {
+                script.setAttribute(key, attr[key]);
+              });
+
+              document.head.appendChild(script);
+            }),
+          addGlobalFn: (key, fn, name = false, parent = window) => {
+            const globalFn = parent.globalFn || {};
+            const keyObj = globalFn[key] || {};
+
+            if (name && keyObj[name]) return;
+
+            name = name || Object.keys(keyObj).length;
+            keyObj[name] = fn;
+            globalFn[key] = keyObj;
+            parent.globalFn = globalFn;
+          },
+          addEventListenerPjax: (ele, event, fn, option = false) => {
+            ele.addEventListener(event, fn, option);
+            utils.addGlobalFn("pjax", () => {
+              ele.removeEventListener(event, fn, option);
+            });
+          },
+          diffDateFormat: (selector) => {
+            selector.forEach((item) => {
+              const date = new Date(item.getAttribute("datetime") || item.textContent);
+              item.textContent = (date.getMonth() + 1).toString() + "/" + date.getDate().toString();
+            });
+          },
+        };
+      })();
+    </script>
+    <!-- theme-->
+    <script>
+      initTheme = () => {
+        let isDarkMode = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        const cachedMode = utils.saveToLocal.get("theme");
+        if (cachedMode === undefined) {
+          const nowMode = isDarkMode ? "dark" : "light";
+          document.documentElement.setAttribute("data-theme", nowMode);
+        } else {
+          document.documentElement.setAttribute("data-theme", cachedMode);
+        }
+        typeof rm === "object" && rm.mode(cachedMode === "dark" && isDarkMode);
+      };
+      initTheme();
+    </script>
+    <script>
+      const GLOBAL_CONFIG = {
+        root: "/",
+        algolia: undefined,
+        localsearch: { preload: false, path: "/search.xml" },
+        runtime: "2025-09-01 00:00:00",
+        lazyload: {
+          enable: false,
+          error: "/img/error_load.avif",
+        },
+        copyright: false,
+        highlight: { limit: 200, expand: true, copy: true, syntax: "highlight.js" },
+        randomlink: true,
+        lang: {
+          theme: { dark: "已切换至深色模式", light: "已切换至浅色模式" },
+          copy: { success: "复制成功", error: "复制失败" },
+          backtop: "返回顶部",
+          time: { day: "天前", hour: "小时前", just: "刚刚", min: "分钟前", month: "个月前" },
+          day: " 天",
+          f12: "开发者模式已打开，请遵循GPL协议。",
+          totalk: "无需删除空行，直接输入评论即可",
+          search: {
+            empty: "找不到你查询的内容：${query}",
+            hit: "找到 ${hits} 条结果，用时 ${time} 毫秒",
+            placeholder: "输入关键词快速查找",
+            count: "共 <b>${count}</b> 条结果。",
+            loading: "搜索中...",
+          },
+          barrage: { title: "热评" },
+        },
+        aside: {
+          state: {
+            morning: "✨ 早上好，新的一天开始了",
+            noon: "🍲 午餐时间",
+            afternoon: "🌞 下午好",
+            night: "早点休息",
+            goodnight: "晚安 😴",
+          },
+          witty_words: ["你可以的", "你一定可以的", "祝你好运，陌生人"],
+          witty_comment: {
+            prefix: "好久不见，",
+            back: "欢迎再次回来，",
+          },
+        },
+        covercolor: {
+          enable: true,
+        },
+        comment: { avatar: "https://gravatar.com/avatar", commentBarrage: true },
+        lightbox: "mediumZoom",
+        right_menu: {
+          mode: { dark: "深色模式", light: "浅色模式" },
+          img_error: "此图片无法复制与下载",
+          music: { start: "播放音乐", stop: "暂停音乐" },
+          barrage: { open: "显示热评", close: "关闭热评" },
+          translate: true,
+          ctrlOriginalMenu: "按住Ctrl+右键可打开浏览器右键菜单",
+        },
+        translate: { translateDelay: 0, defaultEncoding: 2 },
+        lure: false,
+        expire: {
+          time: 30,
+          position: "top",
+          text_prev: "本文发布已超过 ",
+          text_next: " 天，信息可能不再有效，如果观看过程中发现与现状不符,欢迎提醒我更新。",
+        },
+      };
+    </script>
+    <script id="config-diff">
+      var PAGE_CONFIG = {
+        is_post: false,
+        is_page: true,
+        is_home: false,
+        page: "about",
+        toc: false,
+        comment: false,
+        ai_text: false,
+        color: false,
+      };
+    </script>
+    <meta name="generator" content="Hexo 7.3.0" />
+    <link rel="alternate" href="/atom.xml" title="神烦老狗" type="application/atom+xml" />
+  </head>
+  <body id="body" data-type="about">
+    <div>
+      <div id="loading-box" onclick="preloader.endLoading()" style="zoom: 1">
+        <div class="loading-bg">
+          <img
+            class="loading-img nolazyload"
+            src="https://image.laogou717.com/file/image/blog/1757594391083_黑白.png"
+            alt="loading image"
+          />
+        </div>
+      </div>
+      <script>
+        const preloader = {
+          isLoaded: false,
+          endLoading: () => {
+            if (!preloader.isLoaded) {
+              document.getElementById("loading-box").classList.add("loaded");
+              preloader.isLoaded = true;
+              preloader.togglePaceDone();
+            }
+          },
+          initLoading: () => {
+            document.getElementById("loading-box").classList.remove("loaded");
+            preloader.isLoaded = false;
+            preloader.togglePaceDone();
+          },
+          togglePaceDone: () => {
+            document.getElementById("body").className = preloader.isLoaded ? "pace-done" : "";
+          },
+        };
+
+        window.addEventListener("load", () => {
+          preloader.endLoading();
+        });
+
+        window.addEventListener("pjax:send", () => {
+          preloader.initLoading();
+        });
+
+        document.addEventListener("pjax:complete", () => {
+          preloader.endLoading();
+        });
+
+        setTimeout(() => {
+          preloader.endLoading();
+        }, 5000);
+      </script>
+    </div>
+    <div>
+      <div id="console">
+        <div class="close-btn" onclick="sco.hideConsole()">
+          <i class="solitude fas fa-xmark"></i>
+        </div>
+        <div class="console-card-group">
+          <div class="console-card-group-left">
+            <div class="console-card" id="card-newest-comments" onclick="sco.hideConsole()">
+              <div class="card-content">
+                <div class="author-content-item-tips">互动</div>
+                <div class="author-content-item-title">
+                  最新评论<a class="recent-comment-more" href="/recentcomments/" title="最近评论"
+                    ><i class="solitude fas fa-circle-chevron-right"></i
+                  ></a>
+                </div>
+              </div>
+              <div class="console_recentcomments">
+                <script pjax>
+                  (async () => {
+                    document.querySelector(".console-card .console_recentcomments").textContent =
+                      `加载中...`;
+                    const emojiReg = /<img class="tk-owo-emotion" [^>]+>/g;
+                    let cache = utils.saveToLocal.get("twikoo-recent-comments-console");
+                    if (cache) {
+                      setHtml(
+                        document.querySelector(".console-card .console_recentcomments"),
+                        cache
+                      );
+                      return;
+                    }
+                    let ls = [];
+
+                    await fetch("https://twikoo.laogou717.com", {
+                      method: "POST",
+                      body: JSON.stringify({
+                        event: "GET_RECENT_COMMENTS",
+                        includeReply: true,
+                        pageSize: 6,
+                      }),
+                      headers: { "Content-Type": "application/json" },
+                    })
+                      .then((res) => res.json())
+                      .then(async ({ data }) => {
+                        for (const i of data) {
+                          if (i.avatar === undefined)
+                            i.avatar =
+                              "https://gravatar.com/avatar/avatar/d615d5793929e8c7d70eab5f00f7f5f1?d=mp";
+                          let title = "";
+                          if (i.url) {
+                            await fetch(i.url)
+                              .then((res) => res.text())
+                              .then((html) => {
+                                const parser = new DOMParser();
+                                const doc = parser.parseFromString(html, "text/html");
+                                title = doc.querySelector("title").innerText;
+                              })
+                              .catch(() => {
+                                title = i.url;
+                              });
+                          }
+                          if (title.indexOf("|") > 0) {
+                            title = title.split("|")[0];
+                          }
+                          ls.push({
+                            avatar: i.avatar,
+                            nick: i.nick,
+                            title: title,
+                            content: i.comment,
+                            url: i.url + "#" + i.id,
+                            time: i.created,
+                          });
+                        }
+                        setHtml(
+                          document.querySelector(".console-card .console_recentcomments"),
+                          ls
+                        );
+                        utils.saveToLocal.set("twikoo-recent-comments-console", ls, 0.2);
+                      });
+
+                    function setHtml(el, data) {
+                      el.innerHTML =
+                        data.length !== 0
+                          ? data
+                              .map(
+                                (i) => `
+            <div class="comment-card" title="${i.title}" onclick="pjax.loadUrl('${i.url}')">
+                <div class="comment-info">
+                    <img src="${i.avatar}" class="nolazyload" alt="${i.nick}">
+                    <div>
+                        <span class="comment-user">${i.nick}</span>
+                    </div>
+                    <time class="comment-time" datetime="${new Date(i.time)}"></time>
+                </div>
+                <div class="comment-content">${formatContent(i.content)}</div>
+                <div class="comment-title">
+                <i class="solitude fas fa-comment"></i>
+                ${i.title}</div>
+            </div>
+        `
+                              )
+                              .join("")
+                          : `暂无评论...`;
+                      if (typeof utils !== "undefined")
+                        utils.diffDateFormat(document.querySelectorAll(".comment-time"));
+                      else {
+                        document.addEventListener("pjax:complete", () =>
+                          utils.diffDateFormat(document.querySelectorAll(".comment-time"))
+                        );
+                        document.addEventListener("DOMContentLoaded", () =>
+                          utils.diffDateFormat(document.querySelectorAll(".comment-time"))
+                        );
+                      }
+                    }
+
+                    function formatContent(content) {
+                      content = content.replace(emojiReg, "表情");
+                      content = content.replace(/<\/*br>|[\s\uFEFF\xA0]+/g, "");
+                      content = content.replace(/<img.*?>/g, "[图片]");
+                      content = content.replace(/<a.*?>.*?<\/a>/g, "[链接]");
+                      content = content.replace(/<pre.*?>.*?<\/pre>/g, "[代码]");
+                      content = content.replace(/<.*?>/g, "");
+                      return content;
+                    }
+                  })();
+                </script>
+              </div>
+            </div>
+          </div>
+          <div class="console-card-group-right">
+            <div class="console-card tags" onclick="sco.hideConsole()">
+              <div class="card-content">
+                <div class="author-content-item-tips">标签</div>
+                <div class="author-content-item-title">寻找感兴趣的领域</div>
+              </div>
+              <div class="card-tag-cloud">
+                <a href="/tags/Bookmarklet/">Bookmarklet<sup>1</sup></a
+                ><a href="/tags/%E6%B5%8F%E8%A7%88%E5%99%A8%E5%B0%8F%E4%B9%A6%E7%AD%BE/"
+                  >浏览器小书签<sup>1</sup></a
+                ><a href="/tags/Google/">Google<sup>1</sup></a
+                ><a href="/tags/3D%E9%87%8D%E5%BB%BA/">3D重建<sup>1</sup></a
+                ><a href="/tags/%E9%AB%98%E6%96%AF%E6%B3%BC%E6%BA%85/">高斯泼溅<sup>1</sup></a
+                ><a href="/tags/Luma%E6%95%99%E7%A8%8B/">Luma教程<sup>1</sup></a
+                ><a href="/tags/%E6%89%8B%E6%9C%BA3D%E6%89%AB%E6%8F%8F/">手机3D扫描<sup>1</sup></a
+                ><a href="/tags/AI%E5%BA%94%E7%94%A8/">AI应用<sup>1</sup></a
+                ><a href="/tags/GPT4/">GPT4<sup>2</sup></a
+                ><a href="/tags/Claude3-5/">Claude3.5<sup>2</sup></a
+                ><a href="/tags/Cursor/">Cursor<sup>2</sup></a
+                ><a href="/tags/14%E5%A4%A9Pro%E8%AE%A1%E5%88%92/">14天Pro计划<sup>1</sup></a
+                ><a href="/tags/%E9%A3%9E%E4%B9%A6/">飞书<sup>1</sup></a
+                ><a href="/tags/%E6%96%87%E6%A1%A3%E4%B8%8B%E8%BD%BD/">文档下载<sup>1</sup></a
+                ><a href="/tags/%E6%B5%8F%E8%A7%88%E5%99%A8%E6%89%A9%E5%B1%95/"
+                  >浏览器扩展<sup>1</sup></a
+                ><a href="/tags/ChatGPT/">ChatGPT<sup>2</sup></a
+                ><a href="/tags/OpenAI/">OpenAI<sup>2</sup></a
+                ><a href="/tags/%E8%AE%A2%E9%98%85%E6%8C%87%E5%8D%97/">订阅指南<sup>1</sup></a
+                ><a href="/tags/%E9%81%BF%E5%9D%91/">避坑<sup>1</sup></a
+                ><a href="/tags/%E9%99%8D%E6%9C%AC%E5%A2%9E%E6%95%88/">降本增效<sup>1</sup></a
+                ><a href="/tags/AI-Agent/">AI Agent<sup>1</sup></a
+                ><a href="/tags/Skills/">Skills<sup>1</sup></a
+                ><a href="/tags/MCP/">MCP<sup>2</sup></a
+                ><a href="/tags/%E8%87%AA%E5%8A%A8%E5%8C%96/">自动化<sup>1</sup></a
+                ><a href="/tags/%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7/">效率工具<sup>1</sup></a
+                ><a href="/tags/Deepseek/">Deepseek<sup>4</sup></a
+                ><a href="/tags/API/">API<sup>1</sup></a
+                ><a href="/tags/Ollama/">Ollama<sup>3</sup></a
+                ><a href="/tags/Cherry-Studio/">Cherry Studio<sup>1</sup></a
+                ><a href="/tags/%E7%BF%BB%E8%AF%91/">翻译<sup>1</sup></a
+                ><a href="/tags/%E6%8F%92%E4%BB%B6/">插件<sup>1</sup></a
+                ><a href="/tags/%E8%81%94%E7%BD%91/">联网<sup>1</sup></a
+                ><a href="/tags/%E7%83%AD%E9%97%A8/">热门<sup>5</sup></a
+                ><a href="/tags/DeepSeek-R1/">DeepSeek R1<sup>1</sup></a
+                ><a href="/tags/%E9%83%A8%E7%BD%B2/">部署<sup>3</sup></a
+                ><a href="/tags/%E5%8D%87%E7%BA%A7ChatGPT/">升级ChatGPT<sup>1</sup></a
+                ><a href="/tags/Apple%E7%A4%BC%E5%93%81%E5%8D%A1/">Apple礼品卡<sup>1</sup></a
+                ><a href="/tags/Sora2/">Sora2<sup>2</sup></a
+                ><a href="/tags/Android/">Android<sup>1</sup></a
+                ><a href="/tags/Google-Play/">Google Play<sup>1</sup></a
+                ><a href="/tags/APKPure/">APKPure<sup>1</sup></a
+                ><a href="/tags/%E6%97%A0%E6%B0%B4%E5%8D%B0/">无水印<sup>1</sup></a
+                ><a href="/tags/%E5%8E%BB%E6%B0%B4%E5%8D%B0/">去水印<sup>1</sup></a
+                ><a href="/tags/%E9%82%80%E8%AF%B7%E7%A0%81/">邀请码<sup>1</sup></a
+                ><a href="/tags/%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7/">使用技巧<sup>1</sup></a
+                ><a href="/tags/Sora2%E9%82%80%E8%AF%B7%E7%A0%81/">Sora2邀请码<sup>1</sup></a
+                ><a href="/tags/Sora/">Sora<sup>1</sup></a
+                ><a href="/tags/%E6%8A%93%E5%8C%85%E6%8A%80%E6%9C%AF/">抓包技术<sup>1</sup></a
+                ><a href="/tags/iOS%E5%B7%A5%E5%85%B7/">iOS工具<sup>1</sup></a
+                ><a href="/tags/GPT3-5/">GPT3.5<sup>1</sup></a
+                ><a href="/tags/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE/">开源项目<sup>5</sup></a
+                ><a href="/tags/%E9%80%86%E5%90%91/">逆向<sup>1</sup></a
+                ><a href="/tags/AURORA/">AURORA<sup>1</sup></a
+                ><a href="/tags/%E7%BD%91%E7%AB%99%E6%90%AD%E5%BB%BA/">网站搭建<sup>1</sup></a
+                ><a href="/tags/GitHub/">GitHub<sup>1</sup></a
+                ><a href="/tags/Hexo/">Hexo<sup>1</sup></a
+                ><a href="/tags/%E5%B7%A5%E5%85%B7%E9%9B%86%E6%88%90/">工具集成<sup>1</sup></a
+                ><a href="/tags/OneAPI/">OneAPI<sup>1</sup></a
+                ><a href="/tags/%E6%95%99%E7%A8%8B/">教程<sup>1</sup></a
+                ><a href="/tags/%E5%B0%8F%E7%99%BD/">小白<sup>1</sup></a
+                ><a href="/tags/%E6%A1%8C%E9%9D%A2%E8%B4%BE%E7%BB%B4%E6%96%AF/"
+                  >桌面贾维斯<sup>1</sup></a
+                ><a href="/tags/%E5%BC%80%E6%94%BE%E4%BB%A3%E7%A0%81%E8%A7%A3%E9%87%8A%E5%99%A8/"
+                  >开放代码解释器<sup>1</sup></a
+                ><a href="/tags/Open-Interpreter/">Open-Interpreter<sup>1</sup></a
+                ><a href="/tags/%E5%A4%B4%E9%A1%B6%E5%86%92%E7%81%AB/">头顶冒火<sup>1</sup></a
+                ><a href="/tags/Steam/">Steam<sup>1</sup></a
+                ><a href="/tags/Next-js/">Next.js<sup>1</sup></a
+                ><a href="/tags/%E5%B7%A5%E5%85%B7%E5%BC%80%E5%8F%91/">工具开发<sup>1</sup></a
+                ><a href="/tags/AI/">AI<sup>6</sup></a
+                ><a href="/tags/%E6%95%88%E7%8E%87/">效率<sup>1</sup></a
+                ><a href="/tags/%E5%86%99%E4%BD%9C/">写作<sup>1</sup></a
+                ><a href="/tags/Qwen/">Qwen<sup>2</sup></a
+                ><a href="/tags/Qwen3-Omni/">Qwen3-Omni<sup>1</sup></a
+                ><a href="/tags/%E5%85%A8%E6%A8%A1%E6%80%81/">全模态<sup>1</sup></a
+                ><a href="/tags/Wan2-2-Animate/">Wan2.2-Animate<sup>1</sup></a
+                ><a href="/tags/ComfyUI/">ComfyUI<sup>1</sup></a
+                ><a href="/tags/Heygen/">Heygen<sup>1</sup></a
+                ><a href="/tags/Newbing%E9%95%9C%E5%83%8F/">Newbing镜像<sup>2</sup></a
+                ><a href="/tags/Newbing/">Newbing<sup>2</sup></a
+                ><a href="/tags/%E6%9C%AC%E5%9C%B0%E6%A8%A1%E5%9E%8B/">本地模型<sup>1</sup></a
+                ><a href="/tags/Vercel/">Vercel<sup>1</sup></a
+                ><a href="/tags/dns/">dns<sup>1</sup></a
+                ><a href="/tags/%E5%9B%BD%E5%86%85%E6%8F%90%E9%80%9F/">国内提速<sup>1</sup></a
+                ><a href="/tags/nanobanana/">nanobanana<sup>1</sup></a
+                ><a href="/tags/Gemini-2-0-Flash/">Gemini 2.0 Flash<sup>1</sup></a
+                ><a href="/tags/grok2/">grok2<sup>1</sup></a
+                ><a href="/tags/%E9%A9%AC%E6%96%AF%E5%85%8B/">马斯克<sup>1</sup></a
+                ><a href="/tags/X/">X<sup>1</sup></a
+                ><a href="/tags/Grok/">Grok<sup>1</sup></a
+                ><a href="/tags/%E5%AF%B9%E6%AF%94/">对比<sup>1</sup></a
+                ><a href="/tags/LobeChat/">LobeChat<sup>1</sup></a
+                ><a href="/tags/WebUI/">WebUI<sup>1</sup></a
+                ><a href="/tags/Pr%E6%A8%A1%E6%9D%BF/">Pr模板<sup>1</sup></a
+                ><a href="/tags/%E7%BB%BC%E8%89%BA%E8%8A%B1%E5%AD%97/">综艺花字<sup>1</sup></a
+                ><a href="/tags/%E8%87%AA%E5%88%B6%E7%B4%A0%E6%9D%90/">自制素材<sup>1</sup></a
+                ><a href="/tags/Google-AdSense/">Google AdSense<sup>1</sup></a
+                ><a href="/tags/%E7%AB%99%E7%82%B9%E5%8F%98%E7%8E%B0/">站点变现<sup>1</sup></a
+                ><a href="/tags/%E5%AE%A1%E6%A0%B8%E6%8C%87%E5%8D%97/">审核指南<sup>1</sup></a
+                ><a href="/tags/OpenSpeedy/">OpenSpeedy<sup>1</sup></a
+                ><a href="/tags/%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98/">百度网盘<sup>1</sup></a
+                ><a href="/tags/%E4%B8%8B%E8%BD%BD%E5%8A%A0%E9%80%9F/">下载加速<sup>1</sup></a>
+              </div>
+            </div>
+            <div class="console-card history" onclick="sco.hideConsole()">
+              <ul class="card-archive-list">
+                <li class="item">
+                  <a href="/archives/2026/01/"
+                    ><span class="date">2026/01</span>
+                    <div class="count-group">
+                      <span class="count">2</span><span class="unit">篇</span>
+                    </div></a
+                  >
+                </li>
+                <li class="item">
+                  <a href="/archives/2025/10/"
+                    ><span class="date">2025/10</span>
+                    <div class="count-group">
+                      <span class="count">3</span><span class="unit">篇</span>
+                    </div></a
+                  >
+                </li>
+                <li class="item">
+                  <a href="/archives/2025/09/"
+                    ><span class="date">2025/09</span>
+                    <div class="count-group">
+                      <span class="count">10</span><span class="unit">篇</span>
+                    </div></a
+                  >
+                </li>
+                <li class="item">
+                  <a href="/archives/2025/03/"
+                    ><span class="date">2025/03</span>
+                    <div class="count-group">
+                      <span class="count">1</span><span class="unit">篇</span>
+                    </div></a
+                  >
+                </li>
+                <li class="item">
+                  <a href="/archives/2025/02/"
+                    ><span class="date">2025/02</span>
+                    <div class="count-group">
+                      <span class="count">5</span><span class="unit">篇</span>
+                    </div></a
+                  >
+                </li>
+                <li class="item">
+                  <a href="/archives/2024/11/"
+                    ><span class="date">2024/11</span>
+                    <div class="count-group">
+                      <span class="count">1</span><span class="unit">篇</span>
+                    </div></a
+                  >
+                </li>
+                <li class="item">
+                  <a href="/archives/2024/09/"
+                    ><span class="date">2024/09</span>
+                    <div class="count-group">
+                      <span class="count">1</span><span class="unit">篇</span>
+                    </div></a
+                  >
+                </li>
+                <li class="item">
+                  <a href="/archives/2024/08/"
+                    ><span class="date">2024/08</span>
+                    <div class="count-group">
+                      <span class="count">2</span><span class="unit">篇</span>
+                    </div></a
+                  >
+                </li>
+                <li class="item">
+                  <a href="/archives/2024/07/"
+                    ><span class="date">2024/07</span>
+                    <div class="count-group">
+                      <span class="count">1</span><span class="unit">篇</span>
+                    </div></a
+                  >
+                </li>
+                <li class="item">
+                  <a href="/archives/2024/05/"
+                    ><span class="date">2024/05</span>
+                    <div class="count-group">
+                      <span class="count">2</span><span class="unit">篇</span>
+                    </div></a
+                  >
+                </li>
+                <li class="item">
+                  <a href="/archives/2024/04/"
+                    ><span class="date">2024/04</span>
+                    <div class="count-group">
+                      <span class="count">3</span><span class="unit">篇</span>
+                    </div></a
+                  >
+                </li>
+                <li class="item">
+                  <a href="/archives/2024/03/"
+                    ><span class="date">2024/03</span>
+                    <div class="count-group">
+                      <span class="count">2</span><span class="unit">篇</span>
+                    </div></a
+                  >
+                </li>
+                <li class="item">
+                  <a href="/archives/2024/02/"
+                    ><span class="date">2024/02</span>
+                    <div class="count-group">
+                      <span class="count">10</span><span class="unit">篇</span>
+                    </div></a
+                  >
+                </li>
+                <li class="item">
+                  <a href="/archives/2024/01/"
+                    ><span class="date">2024/01</span>
+                    <div class="count-group">
+                      <span class="count">1</span><span class="unit">篇</span>
+                    </div></a
+                  >
+                </li>
+                <li class="item">
+                  <a href="/archives/2023/10/"
+                    ><span class="date">2023/10</span>
+                    <div class="count-group">
+                      <span class="count">2</span><span class="unit">篇</span>
+                    </div></a
+                  >
+                </li>
+                <li class="item">
+                  <a href="/archives/2023/03/"
+                    ><span class="date">2023/03</span>
+                    <div class="count-group">
+                      <span class="count">1</span><span class="unit">篇</span>
+                    </div></a
+                  >
+                </li>
+                <li class="item">
+                  <a href="/archives/2021/12/"
+                    ><span class="date">2021/12</span>
+                    <div class="count-group">
+                      <span class="count">1</span><span class="unit">篇</span>
+                    </div></a
+                  >
+                </li>
+                <li class="item">
+                  <a href="/archives/"
+                    ><span class="date">全部文章</span>
+                    <div class="count-group">
+                      <span class="count">48</span><span class="unit">篇</span>
+                    </div></a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="button-group">
+          <div class="console-btn-item">
+            <span class="darkmode_switchbutton" onclick="sco.switchDarkMode()" title="昼夜切换"
+              ><i class="solitude fas fa-circle-half-stroke"></i
+            ></span>
+          </div>
+          <div class="console-btn-item" id="consoleHideAside">
+            <span class="asideSwitch" onclick="sco.switchHideAside()" title="边栏显示控制"
+              ><i class="solitude fas fa-arrows-left-right-to-line"></i
+            ></span>
+          </div>
+          <div class="console-btn-item" id="consoleMusic" onclick="sco.musicToggle()">
+            <span class="music-switch" title="音乐开关"
+              ><i class="solitude fas fa-compact-disc"></i
+            ></span>
+          </div>
+          <div
+            class="console-btn-item on"
+            id="consoleCommentBarrage"
+            onclick="sco.switchCommentBarrage()"
+          >
+            <span class="commentBarrage"><i class="solitude fas fa-comment"></i></span>
+          </div>
+        </div>
+        <div class="console-mask" onclick="sco.hideConsole()"></div>
+      </div>
+    </div>
+    <div id="sidebar" style="zoom: 1">
+      <div id="menu-mask" style="display: none"></div>
+      <div id="sidebar-menus">
+        <div class="site-data">
+          <div class="data-item is-center">
+            <div class="data-item-link">
+              <a href="/archives/"
+                ><div class="headline">文章</div>
+                <div class="length-num">48</div></a
+              >
+            </div>
+          </div>
+          <div class="data-item is-center">
+            <div class="data-item-link">
+              <a href="/categories/"
+                ><div class="headline">分类</div>
+                <div class="length-num">9</div></a
+              >
+            </div>
+          </div>
+          <div class="data-item is-center">
+            <div class="data-item-link">
+              <a href="/tags/"
+                ><div class="headline">标签</div>
+                <div class="length-num">100</div></a
+              >
+            </div>
+          </div>
+          <div class="data-item is-center">
+            <div class="data-item-link">
+              <a href="/recentcomments/"
+                ><div class="headline">评论</div>
+                <div class="length-num" id="twikoo_allcount">
+                  <i class="solitude fas fa-spinner fa-spin"></i>
+                </div>
+                <script pjax="pjax">
+                  (async () => {
+                    await fetch("https://twikoo.laogou717.com", {
+                      method: "POST",
+                      body: JSON.stringify({
+                        event: "GET_RECENT_COMMENTS",
+                        includeReply: true,
+                        pageSize: 999,
+                      }),
+                      headers: { "Content-Type": "application/json" },
+                    })
+                      .then((res) => res.json())
+                      .then(async ({ data }) => {
+                        document.querySelector("#twikoo_allcount").innerHTML = data.length;
+                      });
+                  })();
+                </script></a
+              >
+            </div>
+          </div>
+        </div>
+        <span class="sidebar-menu-item-title">功能</span>
+        <div class="sidebar-menu-item">
+          <span class="darkmode_switchbutton menu-child" onclick="sco.switchDarkMode()"
+            ><i class="solitude fas fa-circle-half-stroke"></i><span>显示模式</span></span
+          >
+        </div>
+        <div class="back-menu-list-groups">
+          <div class="back-menu-list-group">
+            <div class="back-menu-list-title">我的爱好</div>
+            <div class="back-menu-list">
+              <a class="back-menu-item" href="/music/" title="音乐"
+                ><img
+                  class="nolazyload back-menu-item-icon"
+                  src="https://image.laogou717.com/file/image/blog/nav/tool/LibLxc2z.png"
+                  alt="音乐"
+                /><span class="back-menu-item-text">音乐</span></a
+              ><a class="back-menu-item" href="/categories/%E9%9A%8F%E8%AE%B0/" title="日记"
+                ><img
+                  class="nolazyload back-menu-item-icon"
+                  src="https://image.laogou717.com/file/image/blog/nav/tool/cNKylDHq.png"
+                  alt="日记"
+                /><span class="back-menu-item-text">日记</span></a
+              >
+            </div>
+          </div>
+          <div class="back-menu-list-group">
+            <div class="back-menu-list-title">我的群组</div>
+            <div class="back-menu-list">
+              <a
+                class="back-menu-item"
+                target="_blank"
+                rel="noopener"
+                href="https://qm.qq.com/q/dfXDvWNrj2"
+                title="农夫删全"
+                ><img
+                  class="nolazyload back-menu-item-icon"
+                  src="https://image.laogou717.com/file/image/blog/nav/tool/53qL7VHn.png"
+                  alt="农夫删全"
+                /><span class="back-menu-item-text">农夫删全</span></a
+              ><a
+                class="back-menu-item"
+                target="_blank"
+                rel="noopener"
+                href="https://qm.qq.com/q/XScJExTpAa"
+                title="🐒农夫删全"
+                ><img
+                  class="nolazyload back-menu-item-icon"
+                  src="https://image.laogou717.com/file/image/blog/nav/tool/CIsobJ1B.png"
+                  alt="🐒农夫删全"
+                /><span class="back-menu-item-text">🐒农夫删全</span></a
+              >
+            </div>
+          </div>
+          <div class="back-menu-list-group">
+            <div class="back-menu-list-title">我的项目</div>
+            <div class="back-menu-list">
+              <a
+                class="back-menu-item"
+                target="_blank"
+                rel="noopener"
+                href="https://steamcover.laogou717.com"
+                title="封面获取器"
+                ><img
+                  class="nolazyload back-menu-item-icon"
+                  src="https://image.laogou717.com/file/image/blog/nav/tool/YGcTtQLA.png"
+                  alt="封面获取器"
+                /><span class="back-menu-item-text">封面获取器</span></a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="menus_items">
+          <div class="menus_item">
+            <a class="site-page" href="/"><span>首页</span></a>
+          </div>
+          <div class="menus_item">
+            <a class="site-page" href="javascript:void(0);"><span>文章</span></a>
+            <ul class="menus_item_child">
+              <li>
+                <a class="site-page child" href="/archives/"
+                  ><i class="solitude fas fa-folder-closed"></i><span>全部文章</span></a
+                >
+              </li>
+              <li>
+                <a class="site-page child" href="/categories/"
+                  ><i class="solitude fas fa-clone"></i><span>全部分类</span></a
+                >
+              </li>
+              <li>
+                <a class="site-page child" href="/tags/"
+                  ><i class="solitude fas fa-tags"></i><span>全部标签</span></a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="menus_item">
+            <a class="site-page" href="javascript:void(0);"><span>友链</span></a>
+            <ul class="menus_item_child">
+              <li>
+                <a class="site-page child" href="/links/"
+                  ><i class="solitude fas fa-user-group"></i><span>友情链接</span></a
+                >
+              </li>
+              <li>
+                <a class="site-page child" href="javascript:travelling()"
+                  ><i class="solitude fas fa-gift"></i><span>宝藏博主</span></a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="menus_item">
+            <a class="site-page" href="javascript:void(0);"><span>我的</span></a>
+            <ul class="menus_item_child">
+              <li>
+                <a class="site-page child" href="/about/"
+                  ><i class="solitude fas fa-user"></i><span>关于我</span></a
+                >
+              </li>
+              <li>
+                <a class="site-page child" href="/tlink/"
+                  ><i class="solitude fas fa-toolbox"></i><span>在线工具</span></a
+                >
+              </li>
+              <li>
+                <a class="site-page child" href="/privacy/"
+                  ><i class="solitude fa-solid fa-shield-halved"></i><span>隐私协议</span></a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <span class="sidebar-menu-item-title">标签</span>
+        <div class="card-tags">
+          <div class="card-tag-cloud">
+            <a href="/tags/Bookmarklet/">Bookmarklet<sup>1</sup></a
+            ><a href="/tags/%E6%B5%8F%E8%A7%88%E5%99%A8%E5%B0%8F%E4%B9%A6%E7%AD%BE/"
+              >浏览器小书签<sup>1</sup></a
+            ><a href="/tags/Google/">Google<sup>1</sup></a
+            ><a href="/tags/3D%E9%87%8D%E5%BB%BA/">3D重建<sup>1</sup></a
+            ><a href="/tags/%E9%AB%98%E6%96%AF%E6%B3%BC%E6%BA%85/">高斯泼溅<sup>1</sup></a
+            ><a href="/tags/Luma%E6%95%99%E7%A8%8B/">Luma教程<sup>1</sup></a
+            ><a href="/tags/%E6%89%8B%E6%9C%BA3D%E6%89%AB%E6%8F%8F/">手机3D扫描<sup>1</sup></a
+            ><a href="/tags/AI%E5%BA%94%E7%94%A8/">AI应用<sup>1</sup></a
+            ><a href="/tags/GPT4/">GPT4<sup>2</sup></a
+            ><a href="/tags/Claude3-5/">Claude3.5<sup>2</sup></a
+            ><a href="/tags/Cursor/">Cursor<sup>2</sup></a
+            ><a href="/tags/14%E5%A4%A9Pro%E8%AE%A1%E5%88%92/">14天Pro计划<sup>1</sup></a
+            ><a href="/tags/%E9%A3%9E%E4%B9%A6/">飞书<sup>1</sup></a
+            ><a href="/tags/%E6%96%87%E6%A1%A3%E4%B8%8B%E8%BD%BD/">文档下载<sup>1</sup></a
+            ><a href="/tags/%E6%B5%8F%E8%A7%88%E5%99%A8%E6%89%A9%E5%B1%95/"
+              >浏览器扩展<sup>1</sup></a
+            ><a href="/tags/ChatGPT/">ChatGPT<sup>2</sup></a
+            ><a href="/tags/OpenAI/">OpenAI<sup>2</sup></a
+            ><a href="/tags/%E8%AE%A2%E9%98%85%E6%8C%87%E5%8D%97/">订阅指南<sup>1</sup></a
+            ><a href="/tags/%E9%81%BF%E5%9D%91/">避坑<sup>1</sup></a
+            ><a href="/tags/%E9%99%8D%E6%9C%AC%E5%A2%9E%E6%95%88/">降本增效<sup>1</sup></a
+            ><a href="/tags/AI-Agent/">AI Agent<sup>1</sup></a
+            ><a href="/tags/Skills/">Skills<sup>1</sup></a
+            ><a href="/tags/MCP/">MCP<sup>2</sup></a
+            ><a href="/tags/%E8%87%AA%E5%8A%A8%E5%8C%96/">自动化<sup>1</sup></a
+            ><a href="/tags/%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7/">效率工具<sup>1</sup></a
+            ><a href="/tags/Deepseek/">Deepseek<sup>4</sup></a
+            ><a href="/tags/API/">API<sup>1</sup></a
+            ><a href="/tags/Ollama/">Ollama<sup>3</sup></a
+            ><a href="/tags/Cherry-Studio/">Cherry Studio<sup>1</sup></a
+            ><a href="/tags/%E7%BF%BB%E8%AF%91/">翻译<sup>1</sup></a
+            ><a href="/tags/%E6%8F%92%E4%BB%B6/">插件<sup>1</sup></a
+            ><a href="/tags/%E8%81%94%E7%BD%91/">联网<sup>1</sup></a
+            ><a href="/tags/%E7%83%AD%E9%97%A8/">热门<sup>5</sup></a
+            ><a href="/tags/DeepSeek-R1/">DeepSeek R1<sup>1</sup></a
+            ><a href="/tags/%E9%83%A8%E7%BD%B2/">部署<sup>3</sup></a
+            ><a href="/tags/%E5%8D%87%E7%BA%A7ChatGPT/">升级ChatGPT<sup>1</sup></a
+            ><a href="/tags/Apple%E7%A4%BC%E5%93%81%E5%8D%A1/">Apple礼品卡<sup>1</sup></a
+            ><a href="/tags/Sora2/">Sora2<sup>2</sup></a
+            ><a href="/tags/Android/">Android<sup>1</sup></a
+            ><a href="/tags/Google-Play/">Google Play<sup>1</sup></a
+            ><a href="/tags/APKPure/">APKPure<sup>1</sup></a
+            ><a href="/tags/%E6%97%A0%E6%B0%B4%E5%8D%B0/">无水印<sup>1</sup></a
+            ><a href="/tags/%E5%8E%BB%E6%B0%B4%E5%8D%B0/">去水印<sup>1</sup></a
+            ><a href="/tags/%E9%82%80%E8%AF%B7%E7%A0%81/">邀请码<sup>1</sup></a
+            ><a href="/tags/%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7/">使用技巧<sup>1</sup></a
+            ><a href="/tags/Sora2%E9%82%80%E8%AF%B7%E7%A0%81/">Sora2邀请码<sup>1</sup></a
+            ><a href="/tags/Sora/">Sora<sup>1</sup></a
+            ><a href="/tags/%E6%8A%93%E5%8C%85%E6%8A%80%E6%9C%AF/">抓包技术<sup>1</sup></a
+            ><a href="/tags/iOS%E5%B7%A5%E5%85%B7/">iOS工具<sup>1</sup></a
+            ><a href="/tags/GPT3-5/">GPT3.5<sup>1</sup></a
+            ><a href="/tags/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE/">开源项目<sup>5</sup></a
+            ><a href="/tags/%E9%80%86%E5%90%91/">逆向<sup>1</sup></a
+            ><a href="/tags/AURORA/">AURORA<sup>1</sup></a
+            ><a href="/tags/%E7%BD%91%E7%AB%99%E6%90%AD%E5%BB%BA/">网站搭建<sup>1</sup></a
+            ><a href="/tags/GitHub/">GitHub<sup>1</sup></a
+            ><a href="/tags/Hexo/">Hexo<sup>1</sup></a
+            ><a href="/tags/%E5%B7%A5%E5%85%B7%E9%9B%86%E6%88%90/">工具集成<sup>1</sup></a
+            ><a href="/tags/OneAPI/">OneAPI<sup>1</sup></a
+            ><a href="/tags/%E6%95%99%E7%A8%8B/">教程<sup>1</sup></a
+            ><a href="/tags/%E5%B0%8F%E7%99%BD/">小白<sup>1</sup></a
+            ><a href="/tags/%E6%A1%8C%E9%9D%A2%E8%B4%BE%E7%BB%B4%E6%96%AF/"
+              >桌面贾维斯<sup>1</sup></a
+            ><a href="/tags/%E5%BC%80%E6%94%BE%E4%BB%A3%E7%A0%81%E8%A7%A3%E9%87%8A%E5%99%A8/"
+              >开放代码解释器<sup>1</sup></a
+            ><a href="/tags/Open-Interpreter/">Open-Interpreter<sup>1</sup></a
+            ><a href="/tags/%E5%A4%B4%E9%A1%B6%E5%86%92%E7%81%AB/">头顶冒火<sup>1</sup></a
+            ><a href="/tags/Steam/">Steam<sup>1</sup></a
+            ><a href="/tags/Next-js/">Next.js<sup>1</sup></a
+            ><a href="/tags/%E5%B7%A5%E5%85%B7%E5%BC%80%E5%8F%91/">工具开发<sup>1</sup></a
+            ><a href="/tags/AI/">AI<sup>6</sup></a
+            ><a href="/tags/%E6%95%88%E7%8E%87/">效率<sup>1</sup></a
+            ><a href="/tags/%E5%86%99%E4%BD%9C/">写作<sup>1</sup></a
+            ><a href="/tags/Qwen/">Qwen<sup>2</sup></a
+            ><a href="/tags/Qwen3-Omni/">Qwen3-Omni<sup>1</sup></a
+            ><a href="/tags/%E5%85%A8%E6%A8%A1%E6%80%81/">全模态<sup>1</sup></a
+            ><a href="/tags/Wan2-2-Animate/">Wan2.2-Animate<sup>1</sup></a
+            ><a href="/tags/ComfyUI/">ComfyUI<sup>1</sup></a
+            ><a href="/tags/Heygen/">Heygen<sup>1</sup></a
+            ><a href="/tags/Newbing%E9%95%9C%E5%83%8F/">Newbing镜像<sup>2</sup></a
+            ><a href="/tags/Newbing/">Newbing<sup>2</sup></a
+            ><a href="/tags/%E6%9C%AC%E5%9C%B0%E6%A8%A1%E5%9E%8B/">本地模型<sup>1</sup></a
+            ><a href="/tags/Vercel/">Vercel<sup>1</sup></a
+            ><a href="/tags/dns/">dns<sup>1</sup></a
+            ><a href="/tags/%E5%9B%BD%E5%86%85%E6%8F%90%E9%80%9F/">国内提速<sup>1</sup></a
+            ><a href="/tags/nanobanana/">nanobanana<sup>1</sup></a
+            ><a href="/tags/Gemini-2-0-Flash/">Gemini 2.0 Flash<sup>1</sup></a
+            ><a href="/tags/grok2/">grok2<sup>1</sup></a
+            ><a href="/tags/%E9%A9%AC%E6%96%AF%E5%85%8B/">马斯克<sup>1</sup></a
+            ><a href="/tags/X/">X<sup>1</sup></a
+            ><a href="/tags/Grok/">Grok<sup>1</sup></a
+            ><a href="/tags/%E5%AF%B9%E6%AF%94/">对比<sup>1</sup></a
+            ><a href="/tags/LobeChat/">LobeChat<sup>1</sup></a
+            ><a href="/tags/WebUI/">WebUI<sup>1</sup></a
+            ><a href="/tags/Pr%E6%A8%A1%E6%9D%BF/">Pr模板<sup>1</sup></a
+            ><a href="/tags/%E7%BB%BC%E8%89%BA%E8%8A%B1%E5%AD%97/">综艺花字<sup>1</sup></a
+            ><a href="/tags/%E8%87%AA%E5%88%B6%E7%B4%A0%E6%9D%90/">自制素材<sup>1</sup></a
+            ><a href="/tags/Google-AdSense/">Google AdSense<sup>1</sup></a
+            ><a href="/tags/%E7%AB%99%E7%82%B9%E5%8F%98%E7%8E%B0/">站点变现<sup>1</sup></a
+            ><a href="/tags/%E5%AE%A1%E6%A0%B8%E6%8C%87%E5%8D%97/">审核指南<sup>1</sup></a
+            ><a href="/tags/OpenSpeedy/">OpenSpeedy<sup>1</sup></a
+            ><a href="/tags/%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98/">百度网盘<sup>1</sup></a
+            ><a href="/tags/%E4%B8%8B%E8%BD%BD%E5%8A%A0%E9%80%9F/">下载加速<sup>1</sup></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="page" id="body-wrap">
+      <header class="not-top-img" id="page-header">
+        <nav class="show" id="nav">
+          <div id="nav-group">
+            <div id="blog_name">
+              <div>
+                <div class="back-home-button" tabindex="-1">
+                  <span class="back-home-button-icon"
+                    ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <circle cx="7" cy="7" r="4" />
+                      <circle cx="17" cy="7" r="4" />
+                      <circle cx="7" cy="17" r="4" />
+                      <circle cx="17" cy="17" r="4" />
+                    </svg>
+                  </span>
+                  <div class="back-menu-list-groups">
+                    <div class="back-menu-list-group">
+                      <div class="back-menu-list-title">我的爱好</div>
+                      <div class="back-menu-list">
+                        <a class="back-menu-item" href="/music/" title="音乐"
+                          ><img
+                            class="nolazyload back-menu-item-icon"
+                            src="https://image.laogou717.com/file/image/blog/nav/tool/LibLxc2z.png"
+                            alt="音乐"
+                          /><span class="back-menu-item-text">音乐</span></a
+                        ><a
+                          class="back-menu-item"
+                          href="/categories/%E9%9A%8F%E8%AE%B0/"
+                          title="日记"
+                          ><img
+                            class="nolazyload back-menu-item-icon"
+                            src="https://image.laogou717.com/file/image/blog/nav/tool/cNKylDHq.png"
+                            alt="日记"
+                          /><span class="back-menu-item-text">日记</span></a
+                        >
+                      </div>
+                    </div>
+                    <div class="back-menu-list-group">
+                      <div class="back-menu-list-title">我的群组</div>
+                      <div class="back-menu-list">
+                        <a
+                          class="back-menu-item"
+                          target="_blank"
+                          rel="noopener"
+                          href="https://qm.qq.com/q/dfXDvWNrj2"
+                          title="农夫删全"
+                          ><img
+                            class="nolazyload back-menu-item-icon"
+                            src="https://image.laogou717.com/file/image/blog/nav/tool/53qL7VHn.png"
+                            alt="农夫删全"
+                          /><span class="back-menu-item-text">农夫删全</span></a
+                        ><a
+                          class="back-menu-item"
+                          target="_blank"
+                          rel="noopener"
+                          href="https://qm.qq.com/q/XScJExTpAa"
+                          title="🐒农夫删全"
+                          ><img
+                            class="nolazyload back-menu-item-icon"
+                            src="https://image.laogou717.com/file/image/blog/nav/tool/CIsobJ1B.png"
+                            alt="🐒农夫删全"
+                          /><span class="back-menu-item-text">🐒农夫删全</span></a
+                        >
+                      </div>
+                    </div>
+                    <div class="back-menu-list-group">
+                      <div class="back-menu-list-title">我的项目</div>
+                      <div class="back-menu-list">
+                        <a
+                          class="back-menu-item"
+                          target="_blank"
+                          rel="noopener"
+                          href="https://steamcover.laogou717.com"
+                          title="封面获取器"
+                          ><img
+                            class="nolazyload back-menu-item-icon"
+                            src="https://image.laogou717.com/file/image/blog/nav/tool/YGcTtQLA.png"
+                            alt="封面获取器"
+                          /><span class="back-menu-item-text">封面获取器</span></a
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <a href="/" title="返回博客主页" id="site-name"
+                ><span class="title">神烦老狗</span><i class="solitude fas fa-home"></i
+              ></a>
+            </div>
+            <div id="page-name-mask">
+              <div id="page-name"><a id="page-name-text" onclick="sco.toTop()">关于页</a></div>
+            </div>
+            <div id="menus">
+              <div class="menus_items">
+                <div class="menus_item">
+                  <a class="site-page" href="/"><span>首页</span></a>
+                </div>
+                <div class="menus_item">
+                  <a class="site-page" href="javascript:void(0);"><span>文章</span></a>
+                  <ul class="menus_item_child">
+                    <li>
+                      <a class="site-page child" href="/archives/"
+                        ><i class="solitude fas fa-folder-closed"></i><span>全部文章</span></a
+                      >
+                    </li>
+                    <li>
+                      <a class="site-page child" href="/categories/"
+                        ><i class="solitude fas fa-clone"></i><span>全部分类</span></a
+                      >
+                    </li>
+                    <li>
+                      <a class="site-page child" href="/tags/"
+                        ><i class="solitude fas fa-tags"></i><span>全部标签</span></a
+                      >
+                    </li>
+                  </ul>
+                </div>
+                <div class="menus_item">
+                  <a class="site-page" href="javascript:void(0);"><span>友链</span></a>
+                  <ul class="menus_item_child">
+                    <li>
+                      <a class="site-page child" href="/links/"
+                        ><i class="solitude fas fa-user-group"></i><span>友情链接</span></a
+                      >
+                    </li>
+                    <li>
+                      <a class="site-page child" href="javascript:travelling()"
+                        ><i class="solitude fas fa-gift"></i><span>宝藏博主</span></a
+                      >
+                    </li>
+                  </ul>
+                </div>
+                <div class="menus_item">
+                  <a class="site-page" href="javascript:void(0);"><span>我的</span></a>
+                  <ul class="menus_item_child">
+                    <li>
+                      <a class="site-page child" href="/about/"
+                        ><i class="solitude fas fa-user"></i><span>关于我</span></a
+                      >
+                    </li>
+                    <li>
+                      <a class="site-page child" href="/tlink/"
+                        ><i class="solitude fas fa-toolbox"></i><span>在线工具</span></a
+                      >
+                    </li>
+                    <li>
+                      <a class="site-page child" href="/privacy/"
+                        ><i class="solitude fa-solid fa-shield-halved"></i><span>隐私协议</span></a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div id="nav-left"></div>
+            <div id="nav-right">
+              <div class="nav-button" id="travellings_button">
+                <a class="site-page" href="/message/" title=""
+                  ><i class="solitude fas fa-message"></i
+                ></a>
+              </div>
+              <div class="nav-button" id="randomPost_button">
+                <a
+                  class="site-page"
+                  onclick="toRandomPost()"
+                  title="随机一篇文章"
+                  href="javascript:void(0);"
+                  ><i class="solitude fas fa-dice-d6"></i
+                ></a>
+              </div>
+              <div class="nav-button" id="search-button">
+                <a class="site-page social-icon search" href="javascript:void(0);" title="搜索"
+                  ><i class="solitude fas fa-magnifying-glass"></i
+                ></a>
+              </div>
+              <div class="nav-button" id="nav-console">
+                <a
+                  class="console_switchbutton"
+                  onclick="sco.showConsole()"
+                  title="中控台"
+                  href="javascript:void(0);"
+                  ><label><i class="left"></i><i class="center"></i><i class="right"></i></label
+                ></a>
+              </div>
+              <div class="nav-button" id="nav-totop" onclick="sco.toTop()">
+                <a class="totopbtn"
+                  ><i class="solitude fas fa-arrow-up"></i><span id="percent">0</span></a
+                >
+              </div>
+              <div id="toggle-menu">
+                <a class="site-page"><i class="solitude fas fa-bars"></i></a>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </header>
+      <main class="layout hide-aside" id="content-inner">
+        <div id="page">
+          <div id="about-page">
+            <div class="author-info">
+              <div class="author-tag-left">
+                <span class="author-tag">🎨 艺术创作发烧友</span
+                ><span class="author-tag">💻 编程技巧分享者</span
+                ><span class="author-tag">🏠 捕捉生活的瞬间</span
+                ><span class="author-tag">📹 视频创作艺术家</span>
+              </div>
+              <div class="author-img">
+                <img src="https://image.laogou717.com/file/image/blog/1757594391083_黑白.png" />
+              </div>
+              <div class="author-tag-right">
+                <span class="author-tag">挖掘编程的秘密 🔍</span
+                ><span class="author-tag">不放弃无限进步 🏃</span
+                ><span class="author-tag">现实中唯唯诺诺 🧱</span
+                ><span class="author-tag">互联网重拳出击 💢</span>
+              </div>
+            </div>
+            <div class="author-title">关于老狗</div>
+            <div class="author-content">
+              <div class="author-content-item myInfoAndWittyWord">
+                <div class="title1">倘若生活太苦，我便往里加点糖✨</div>
+                <div class="title2"><span class="inline-word">神烦老狗 | 段枫</span></div>
+                <div class="title1">致力于降低人与人之间的信息差</div>
+              </div>
+              <div class="aboutsiteTips author-content-item">
+                <div class="author-content-item-tips">理想</div>
+                <h2>
+                  <span class="inline-word">源于<br />热爱而去 努力</span>
+                  <div class="mask">
+                    <span class="first-tips" data-show="">学习</span><span>奋斗</span
+                    ><span>创作</span><span data-up="">思考</span>
+                  </div>
+                </h2>
+              </div>
+            </div>
+            <script>
+              var pursuitInterval = null;
+              pursuitInterval = setInterval(function () {
+                const show = document.querySelector("span[data-show]");
+                const next = show.nextElementSibling || document.querySelector(".first-tips");
+                const up = document.querySelector("span[data-up]");
+                if (up) {
+                  up.removeAttribute("data-up");
+                }
+                show.removeAttribute("data-show");
+                show.setAttribute("data-up", "");
+                next.setAttribute("data-show", "");
+              }, 2000);
+
+              document.addEventListener("pjax:send", function () {
+                clearInterval(pursuitInterval);
+              });
+            </script>
+            <div class="author-content">
+              <div class="author-content-item skills">
+                <div class="card-content">
+                  <div class="author-content-item-tips">技能</div>
+                  <span class="author-content-item-title">开启创造力</span>
+                  <div class="skills-style-group">
+                    <div class="tags-group-all">
+                      <div class="tags-group-wrapper">
+                        <div class="tags-group-icon-pair">
+                          <div class="tags-group-icon" style="background: #f54290">
+                            <i class="fas fa-video" title="视频剪辑" style="color:"></i>
+                          </div>
+                          <div class="tags-group-icon" style="background: #42b883">
+                            <i class="fab fa-vuejs" title="前端设计" style="color:"></i>
+                          </div>
+                        </div>
+                        <div class="tags-group-icon-pair">
+                          <div class="tags-group-icon" style="background: #333">
+                            <i class="fab fa-js" title="编程" style="color:"></i>
+                          </div>
+                          <div class="tags-group-icon" style="background: #007dfa">
+                            <i class="fas fa-server" title="系统工程" style="color:"></i>
+                          </div>
+                        </div>
+                        <div class="tags-group-icon-pair">
+                          <div class="tags-group-icon" style="background: #ffffff">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Web%E5%89%AA%E6%98%A0%E7%B3%BB%E5%88%97/vscode.svg"
+                              title="VSCode"
+                            />
+                          </div>
+                          <div class="tags-group-icon" style="background: #57b6e6">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Web09/643293b0f0abe.png"
+                              title="Docker"
+                            />
+                          </div>
+                        </div>
+                        <div class="tags-group-icon-pair">
+                          <div class="tags-group-icon" style="background: #4082c3">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Web15/639aa3a5c240e.png"
+                              title="Photoshop"
+                            />
+                          </div>
+                          <div class="tags-group-icon" style="background: #333">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Websvg/node-logo.svg"
+                              title="Node"
+                            />
+                          </div>
+                        </div>
+                        <div class="tags-group-icon-pair">
+                          <div class="tags-group-icon" style="background: #000000">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-WebVercel_light_dark/Vercel_dark.svg"
+                              title="Vercel"
+                            />
+                          </div>
+                          <div class="tags-group-icon" style="background: #ffffff">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Webnextjs.svg"
+                              title="Next.js"
+                            />
+                          </div>
+                        </div>
+                        <div class="tags-group-icon-pair">
+                          <div class="tags-group-icon" style="background: #ffffff">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-WebOpenAI_light_dark/OpenAI_light.svg"
+                              title="ChatGPT"
+                            />
+                          </div>
+                          <div class="tags-group-icon" style="background: #937df7">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Websvg/vite-logo.svg"
+                              title="Vite"
+                            />
+                          </div>
+                        </div>
+                        <div class="tags-group-icon-pair">
+                          <div class="tags-group-icon" style="background: #cb9b7a">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Web%E5%89%AA%E6%98%A0%E7%B3%BB%E5%88%97/claude-ai.svg"
+                              title="Claude"
+                            />
+                          </div>
+                          <div class="tags-group-icon" style="background: #ffffff">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Web%E5%89%AA%E6%98%A0%E7%B3%BB%E5%88%97/bing.svg"
+                              title="Bing"
+                            />
+                          </div>
+                        </div>
+                        <div class="tags-group-icon-pair">
+                          <div class="tags-group-icon" style="background: #000059">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Webafter-effects.svg"
+                              title="After Effects"
+                            />
+                          </div>
+                          <div class="tags-group-icon" style="background: #ffffff">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-WebZeabur_light_dark/Zeabur_light.svg"
+                              title="Zeabur"
+                            />
+                          </div>
+                        </div>
+                        <div class="tags-group-icon-pair">
+                          <div class="tags-group-icon" style="background: #ffffff">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Web09/643293b1184e9.jpg"
+                              title="Java"
+                            />
+                          </div>
+                          <div class="tags-group-icon" style="background: #f54290">
+                            <i class="fas fa-video" title="视频剪辑" style="color:"></i>
+                          </div>
+                        </div>
+                        <div class="tags-group-icon-pair">
+                          <div class="tags-group-icon" style="background: #42b883">
+                            <i class="fab fa-vuejs" title="前端设计" style="color:"></i>
+                          </div>
+                          <div class="tags-group-icon" style="background: #333">
+                            <i class="fab fa-js" title="编程" style="color:"></i>
+                          </div>
+                        </div>
+                        <div class="tags-group-icon-pair">
+                          <div class="tags-group-icon" style="background: #007dfa">
+                            <i class="fas fa-server" title="系统工程" style="color:"></i>
+                          </div>
+                          <div class="tags-group-icon" style="background: #ffffff">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Web%E5%89%AA%E6%98%A0%E7%B3%BB%E5%88%97/vscode.svg"
+                              title="VSCode"
+                            />
+                          </div>
+                        </div>
+                        <div class="tags-group-icon-pair">
+                          <div class="tags-group-icon" style="background: #57b6e6">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Web09/643293b0f0abe.png"
+                              title="Docker"
+                            />
+                          </div>
+                          <div class="tags-group-icon" style="background: #4082c3">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Web15/639aa3a5c240e.png"
+                              title="Photoshop"
+                            />
+                          </div>
+                        </div>
+                        <div class="tags-group-icon-pair">
+                          <div class="tags-group-icon" style="background: #333">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Websvg/node-logo.svg"
+                              title="Node"
+                            />
+                          </div>
+                          <div class="tags-group-icon" style="background: #000000">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-WebVercel_light_dark/Vercel_dark.svg"
+                              title="Vercel"
+                            />
+                          </div>
+                        </div>
+                        <div class="tags-group-icon-pair">
+                          <div class="tags-group-icon" style="background: #ffffff">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Webnextjs.svg"
+                              title="Next.js"
+                            />
+                          </div>
+                          <div class="tags-group-icon" style="background: #ffffff">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-WebOpenAI_light_dark/OpenAI_light.svg"
+                              title="ChatGPT"
+                            />
+                          </div>
+                        </div>
+                        <div class="tags-group-icon-pair">
+                          <div class="tags-group-icon" style="background: #937df7">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Websvg/vite-logo.svg"
+                              title="Vite"
+                            />
+                          </div>
+                          <div class="tags-group-icon" style="background: #cb9b7a">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Web%E5%89%AA%E6%98%A0%E7%B3%BB%E5%88%97/claude-ai.svg"
+                              title="Claude"
+                            />
+                          </div>
+                        </div>
+                        <div class="tags-group-icon-pair">
+                          <div class="tags-group-icon" style="background: #ffffff">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Web%E5%89%AA%E6%98%A0%E7%B3%BB%E5%88%97/bing.svg"
+                              title="Bing"
+                            />
+                          </div>
+                          <div class="tags-group-icon" style="background: #000059">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Webafter-effects.svg"
+                              title="After Effects"
+                            />
+                          </div>
+                        </div>
+                        <div class="tags-group-icon-pair">
+                          <div class="tags-group-icon" style="background: #ffffff">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-WebZeabur_light_dark/Zeabur_light.svg"
+                              title="Zeabur"
+                            />
+                          </div>
+                          <div class="tags-group-icon" style="background: #ffffff">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Web09/643293b1184e9.jpg"
+                              title="Java"
+                            />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="skills-list">
+                      <div class="skill-info">
+                        <div class="skill-icon" style="background: #f54290">
+                          <i class="fas fa-video" title="视频剪辑" style="color:"></i>
+                        </div>
+                        <div class="skill-name"><span>视频剪辑</span></div>
+                      </div>
+                      <div class="skill-info">
+                        <div class="skill-icon" style="background: #42b883">
+                          <i class="fab fa-vuejs" title="前端设计" style="color:"></i>
+                        </div>
+                        <div class="skill-name"><span>前端设计</span></div>
+                      </div>
+                      <div class="skill-info">
+                        <div class="skill-icon" style="background: #333">
+                          <i class="fab fa-js" title="编程" style="color:"></i>
+                        </div>
+                        <div class="skill-name"><span>编程</span></div>
+                      </div>
+                      <div class="skill-info">
+                        <div class="skill-icon" style="background: #007dfa">
+                          <i class="fas fa-server" title="系统工程" style="color:"></i>
+                        </div>
+                        <div class="skill-name"><span>系统工程</span></div>
+                      </div>
+                      <div class="skill-info">
+                        <div class="skill-icon" style="background: #ffffff">
+                          <img
+                            src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Web%E5%89%AA%E6%98%A0%E7%B3%BB%E5%88%97/vscode.svg"
+                            title="VSCode"
+                          />
+                        </div>
+                        <div class="skill-name"><span>VSCode</span></div>
+                      </div>
+                      <div class="skill-info">
+                        <div class="skill-icon" style="background: #57b6e6">
+                          <img
+                            src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Web09/643293b0f0abe.png"
+                            title="Docker"
+                          />
+                        </div>
+                        <div class="skill-name"><span>Docker</span></div>
+                      </div>
+                      <div class="skill-info">
+                        <div class="skill-icon" style="background: #4082c3">
+                          <img
+                            src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Web15/639aa3a5c240e.png"
+                            title="Photoshop"
+                          />
+                        </div>
+                        <div class="skill-name"><span>Photoshop</span></div>
+                      </div>
+                      <div class="skill-info">
+                        <div class="skill-icon" style="background: #333">
+                          <img
+                            src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Websvg/node-logo.svg"
+                            title="Node"
+                          />
+                        </div>
+                        <div class="skill-name"><span>Node</span></div>
+                      </div>
+                      <div class="skill-info">
+                        <div class="skill-icon" style="background: #000000">
+                          <img
+                            src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-WebVercel_light_dark/Vercel_dark.svg"
+                            title="Vercel"
+                          />
+                        </div>
+                        <div class="skill-name"><span>Vercel</span></div>
+                      </div>
+                      <div class="skill-info">
+                        <div class="skill-icon" style="background: #ffffff">
+                          <img
+                            src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Webnextjs.svg"
+                            title="Next.js"
+                          />
+                        </div>
+                        <div class="skill-name"><span>Next.js</span></div>
+                      </div>
+                      <div class="skill-info">
+                        <div class="skill-icon" style="background: #ffffff">
+                          <img
+                            src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-WebOpenAI_light_dark/OpenAI_light.svg"
+                            title="ChatGPT"
+                          />
+                        </div>
+                        <div class="skill-name"><span>ChatGPT</span></div>
+                      </div>
+                      <div class="skill-info">
+                        <div class="skill-icon" style="background: #937df7">
+                          <img
+                            src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Websvg/vite-logo.svg"
+                            title="Vite"
+                          />
+                        </div>
+                        <div class="skill-name"><span>Vite</span></div>
+                      </div>
+                      <div class="skill-info">
+                        <div class="skill-icon" style="background: #cb9b7a">
+                          <img
+                            src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Web%E5%89%AA%E6%98%A0%E7%B3%BB%E5%88%97/claude-ai.svg"
+                            title="Claude"
+                          />
+                        </div>
+                        <div class="skill-name"><span>Claude</span></div>
+                      </div>
+                      <div class="skill-info">
+                        <div class="skill-icon" style="background: #ffffff">
+                          <img
+                            src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Web%E5%89%AA%E6%98%A0%E7%B3%BB%E5%88%97/bing.svg"
+                            title="Bing"
+                          />
+                        </div>
+                        <div class="skill-name"><span>Bing</span></div>
+                      </div>
+                      <div class="skill-info">
+                        <div class="skill-icon" style="background: #000059">
+                          <img
+                            src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Webafter-effects.svg"
+                            title="After Effects"
+                          />
+                        </div>
+                        <div class="skill-name"><span>After Effects</span></div>
+                      </div>
+                      <div class="skill-info">
+                        <div class="skill-icon" style="background: #ffffff">
+                          <img
+                            src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-WebZeabur_light_dark/Zeabur_light.svg"
+                            title="Zeabur"
+                          />
+                        </div>
+                        <div class="skill-name"><span>Zeabur</span></div>
+                      </div>
+                      <div class="skill-info">
+                        <div class="skill-icon" style="background: #ffffff">
+                          <img
+                            src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Web09/643293b1184e9.jpg"
+                            title="Java"
+                          />
+                        </div>
+                        <div class="skill-name"><span>Java</span></div>
+                      </div>
+                      <div class="etc">...</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="author-content-item careers">
+                <div class="card-content">
+                  <div class="author-content-item-tips">生涯</div>
+                  <span class="author-content-item-title">无限进步</span>
+                  <div class="careers-group">
+                    <div class="careers-item">
+                      <div class="circle" style="background: #007dfa"></div>
+                      <div class="name">EDU, 计算机安全专业</div>
+                    </div>
+                    <div class="careers-item">
+                      <div class="circle" style="background: #fbbe14"></div>
+                      <div class="name">EDU, APP开发工程专业</div>
+                    </div>
+                    <div class="careers-item">
+                      <div class="circle" style="background: #2ea14c"></div>
+                      <div class="name">EDU, 网络市场营销专业</div>
+                    </div>
+                  </div>
+                  <img
+                    class="author-content-img"
+                    src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-WebPictures/EDU1.png"
+                    alt="生涯"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="author-content">
+              <div class="author-content-item personalities">
+                <div class="author-content-item-tips">性格</div>
+                <span class="author-content-item-title">提倡者</span>
+                <div class="title2" style="color: #800080">INTP-T</div>
+                <div class="image">
+                  <img
+                    class="nolazyload"
+                    src="https://image.laogou717.com/file/image/blog/1757590617148_image.png"
+                  />
+                </div>
+                <div class="post-tips">
+                  在
+                  <a target="_blank" rel="noopener" href="https://www.16personalities.com/"
+                    >16personalities </a
+                  >了解更多关于
+                  <a
+                    target="_blank"
+                    rel="noopener"
+                    href="https://www.16personalities.com/intp-personality"
+                    >逻辑学家</a
+                  >
+                </div>
+              </div>
+              <div class="author-content-item myphoto">
+                <img
+                  class="author-content-img"
+                  src="https://image.laogou717.com/file/image/blog/1757590324462_image.png"
+                  alt="my photo"
+                />
+              </div>
+            </div>
+            <div class="author-content">
+              <div class="author-content-item maxim">
+                <div class="author-content-item-tips">座右铭</div>
+                <span class="maxim-title"><span>但行好事，</span><span>莫问前程。</span></span>
+              </div>
+              <div class="author-content-item buff">
+                <div class="card-content">
+                  <div class="author-content-item-tips">特长</div>
+                  <span class="buff-title"
+                    ><span>脑洞大开<span class="inline-word">厕所战神</span></span
+                    ><span>写日记技能<span class="inline-word">MAX</span></span></span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="author-content">
+              <style>
+                .game-0::after {
+                  box-shadow: 0 -69px 203px 11px #04120f inset !important;
+                }
+              </style>
+              <div
+                class="author-content-item game game-0"
+                style="
+                  background: url(https://cdn.akamai.steamstatic.com/steam/apps/304430/capsule_616x353.jpg)
+                    no-repeat top;
+                  background-size: cover;
+                "
+              >
+                <div class="card-content">
+                  <div class="author-content-item-tips">游戏爱好</div>
+                  <span class="author-content-item-title">INSIDE</span>
+                  <div class="content-bottom"><div class="tips">最爱的一款游戏</div></div>
+                </div>
+              </div>
+              <style>
+                .game-1::after {
+                  box-shadow: 0 -69px 203px 11px #1a120a inset !important;
+                }
+              </style>
+              <div
+                class="author-content-item game game-1"
+                style="
+                  background: url(https://cdn.akamai.steamstatic.com/steam/apps/2358720/capsule_616x353.jpg)
+                    no-repeat top;
+                  background-size: cover;
+                "
+              >
+                <div class="card-content">
+                  <div class="author-content-item-tips">游戏爱好</div>
+                  <span class="author-content-item-title">黑神话：悟空</span>
+                  <div class="content-bottom"><div class="tips">国产动作天花板</div></div>
+                </div>
+              </div>
+            </div>
+            <div class="author-content">
+              <div class="author-content-item comic">
+                <div class="card-content">
+                  <div class="author-content-item-tips">爱好番剧</div>
+                  <span class="author-content-item-title">追番</span>
+                  <div class="content-bottom">
+                    <div class="tips">科幻、动漫、推理</div>
+                    <div class="banner-button-group">
+                      <a class="banner-button" href="/pyq/"
+                        ><i class="solitude fas fa-circle-chevron-right"></i
+                        ><span class="banner-button-text">观看记录</span></a
+                      >
+                    </div>
+                  </div>
+                  <div class="comic-box">
+                    <a
+                      class="comic-item"
+                      href="https://www.bilibili.com/bangumi/play/ss41235?theme=movie&amp;spm_id_from=333.337.0.0"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      title="哆啦A梦"
+                      ><div class="comic-item-cover">
+                        <img
+                          class="nolazyload"
+                          src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Webpicgo-clipboard-images/20240211100102.png"
+                          alt="哆啦A梦"
+                        /></div></a
+                    ><a
+                      class="comic-item"
+                      href="https://www.bilibili.com/bangumi/play/ss33378?spm_id_from=333.337.0.0"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      title="名侦探柯南"
+                      ><div class="comic-item-cover">
+                        <img
+                          class="nolazyload"
+                          src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Web49074_ZyAWw.jpg"
+                          alt="名侦探柯南"
+                        /></div></a
+                    ><a
+                      class="comic-item"
+                      href="https://bangumi.tv/subject/146093"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      title="亚人"
+                      ><div class="comic-item-cover">
+                        <img
+                          class="nolazyload"
+                          src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Web146093_LATHF.jpg"
+                          alt="亚人"
+                        /></div></a
+                    ><a
+                      class="comic-item"
+                      href="https://bangumi.tv/subject/110049"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      title="进击的巨人"
+                      ><div class="comic-item-cover">
+                        <img
+                          class="nolazyload"
+                          src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Web110049_bV5g9.jpg"
+                          alt="进击的巨人"
+                        /></div></a
+                    ><a
+                      class="comic-item"
+                      href="https://www.bilibili.com/bangumi/play/ss38958?spm_id_from=333.337.0.0"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      title="漂流少年"
+                      ><div class="comic-item-cover">
+                        <img
+                          class="nolazyload"
+                          src="https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Web332649_32TAQ.jpg"
+                          alt="漂流少年"
+                        /></div
+                    ></a>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="author-content-item like-music"
+                style="
+                  background: url(https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-WebDesktop/03cc5175f1b2e345.jpeg)
+                    no-repeat center/cover;
+                "
+              >
+                <div class="card-content">
+                  <div class="author-content-item-tips">音乐偏好</div>
+                  <span class="author-content-item-title">周杰伦、Hiphop、民谣、华语流行</span>
+                  <div class="content-bottom">
+                    <div class="tips">一起欣赏更多音乐</div>
+                    <div class="banner-button-group">
+                      <a class="banner-button" href="/music/"
+                        ><i class="solitude fas fa-circle-chevron-right"></i
+                        ><span class="banner-button-text">更多推荐</span></a
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="author-content-item like-technology"
+                style="
+                  background: url(https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Web%E5%AD%97%E5%B9%95/AIkeji.webp)
+                    no-repeat center/cover;
+                "
+              >
+                <div class="card-content">
+                  <div class="author-content-item-tips">关注偏好</div>
+                  <span class="author-content-item-title">数码科技、人工智能</span>
+                  <div class="content-bottom"><div class="tips">手机、电脑硬件、ChatGPT</div></div>
+                </div>
+              </div>
+            </div>
+            <div class="author-content">
+              <div
+                class="about-statistic author-content-item"
+                style="
+                  background: url(https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-WebPictures/code.png);
+                "
+              >
+                <div class="card-content">
+                  <div class="author-content-item-tips">数据</div>
+                  <span class="author-content-item-title">访问统计</span>
+                  <div id="statistic"></div>
+                  <div class="post-tips">本站采用 51LA 网站统计</div>
+                </div>
+                <script>
+                  fetch(
+                    "https://v6-widget.51.la/v6/3Hp2Kvi3RkL73Zr9/quote.js?theme=0&amp;col=true&amp;f=12&amp;badge=icon_0&amp;icon=center"
+                  )
+                    .then((res) => res.text())
+                    .then((data) => {
+                      const title = [
+                        "最近活跃",
+                        "今日人数",
+                        "今日访问",
+                        "昨日人数",
+                        "昨日访问",
+                        "本月访问",
+                        "总访问量",
+                      ];
+                      let num = data.match(/(<\/span><span>).*?(\/span><\/p>)/g);
+                      num = num.map((el) => {
+                        let val = el.replace(/(<\/span><span>)/g, "");
+                        return val.replace(/(<\/span><\/p>)/g, "");
+                      });
+                      const s = document.getElementById("statistic");
+                      let html = "";
+                      for (let i = 0; i < num.length; i++) {
+                        if (i === 0) continue; // 只跳过“最近活跃”，其余包括“总访问量”全部展示
+                        html += `<div><span>${title[i]}</span><span id="${title[i]}">${num[i]}</span></div>`;
+                      }
+                      s.innerHTML = html;
+                    });
+                </script>
+              </div>
+              <style>
+                :root {
+                  --site-about-oneself-map--light: url(https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Webpicgo-clipboard-images/20240211104447.png);
+                  --site-about-oneself-map--dark: url(https://cdn.jsdelivr.net/gh/JonasTech0/Jonas-imgs-240211/2024-02-11-Webpicgo-clipboard-images/20240211104447.png);
+                }
+              </style>
+              <div class="author-content-item-group column mapAndInfo">
+                <div class="author-content-item map single">
+                  <span class="map-title">我现在住在中国，某市</span>
+                </div>
+                <div class="author-content-item selfInfo single">
+                  <div>
+                    <span class="selfInfo-title">生于</span
+                    ><span class="selfInfo-content" style="color: #43a6c6">1999</span>
+                  </div>
+                  <div>
+                    <span class="selfInfo-title">EDU</span
+                    ><span class="selfInfo-content" style="color: #c69043">计算机专业</span>
+                  </div>
+                  <div>
+                    <span class="selfInfo-title">现在职业</span
+                    ><span class="selfInfo-content" style="color: #b04fe6">互联网</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="author-content">
+              <div class="create-site-post author-content-item single">
+                <div class="author-content-item-tips">心路历程</div>
+                <span class="author-content-item-title">为什么建站？</span
+                >创建这个站的时候，想要就是能够有一个自己能够<b>积累知识、积累兴趣</b>的地方。
+                和他人分享，会让这些成为积累和沉淀。如果能够帮助到更多的人，帮助更多人解决问题，
+                那一定是非常棒的事情。这里的内容会有<b>技能教程</b>、有<b>生活吐槽</b>、有<b>想法思考</b>。
+                一般我研究什么、发现了什么都会分享在这里。 这就是建站的本意，也是我分享生活的方式。
+              </div>
+            </div>
+            <div class="author-content" id="tenyear">
+              <div class="create-site-post author-content-item single">
+                <div class="author-content-item-tips">十年之约</div>
+                <div class="author-content-item-title">一个人的寂寞，一群人的狂欢。</div>
+                <p></p>
+                <div class="tenyear-timeline">
+                  <div class="progress"></div>
+                  <div class="past-time"></div>
+                  <div class="percentage-label"></div>
+                </div>
+                <div class="time-labels">
+                  <div class="start-time" id="tenyear-start-time">11/21/2022</div>
+                  <div class="end-time" id="tenyear-end-time">11/21/2032</div>
+                </div>
+              </div>
+            </div>
+            <script>
+              function updateTenYearProgress() {
+                let progressElement = document.querySelector(".progress");
+                let pastTimeElement = document.querySelector(".past-time");
+                let percentageLabelElement = document.querySelector(".percentage-label");
+                let startTimeElement = document.getElementById("tenyear-start-time");
+                let endTimeElement = document.getElementById("tenyear-end-time");
+                let startTime = new Date(startTimeElement.textContent).getTime();
+                let endTime = new Date(endTimeElement.textContent).getTime();
+
+                const currentTime = new Date().getTime();
+                const progress = ((currentTime - startTime) / (endTime - startTime)) * 100;
+                const progressPercentage = Math.min(progress, 100) + "%";
+
+                pastTimeElement.style.setProperty("--past-time-percentage", progress + "%");
+                progressElement.style.setProperty("--progress-percentage", progressPercentage);
+                if (progress > 5) {
+                  percentageLabelElement.textContent = `${progress.toFixed(0)}%`;
+                  percentageLabelElement.style.left = `calc(${progress}% - 35px)`;
+                }
+
+                percentageLabelElement.style.visibility = "visible";
+              }
+
+              if (document.getElementById("tenyear")) {
+                updateTenYearProgress();
+              }
+            </script>
+            <div class="author-content">
+              <div class="author-content-item single reward">
+                <div class="author-content-item-tips">致谢</div>
+                <span class="author-content-item-title">赞赏名单</span>
+                <div class="author-content-item-description">
+                  感谢赞赏的人，因为你们，让我感受到在做的事情创造了价值。
+                </div>
+                <div class="reward-list-all">
+                  <div class="reward-list-item">
+                    <div class="reward-list-item-name">RawChat</div>
+                    <div class="reward-list-bottom-group">
+                      <div class="reward-list-item-money" style="background-color: #09bb07">
+                        <i class="solitude fas fa-gift"></i>¥ 112.9
+                      </div>
+                      <time
+                        class="datetime reward-list-item-time"
+                        datetime="2024-03-30T18:32:30+00:00"
+                      ></time>
+                    </div>
+                  </div>
+                  <div class="reward-list-item">
+                    <div class="reward-list-item-name">探索AI分享</div>
+                    <div class="reward-list-bottom-group">
+                      <div class="reward-list-item-money" style="background-color: #ff6b6b">
+                        <i class="solitude fas fa-heart"></i>¥ 3.36
+                      </div>
+                      <time
+                        class="datetime reward-list-item-time"
+                        datetime="2024-02-27T20:28:29+00:00"
+                      ></time>
+                    </div>
+                  </div>
+                  <div class="reward-list-item">
+                    <div class="reward-list-item-name">Keynes*</div>
+                    <div class="reward-list-bottom-group">
+                      <div class="reward-list-item-money" style="background-color: #ffd166">
+                        <i class="solitude fas fa-coins"></i>¥ 176
+                      </div>
+                      <time
+                        class="datetime reward-list-item-time"
+                        datetime="2024-01-30T00:00:00+00:00"
+                      ></time>
+                    </div>
+                  </div>
+                  <div class="reward-list-item">
+                    <div class="reward-list-item-name">匿名*姿</div>
+                    <div class="reward-list-bottom-group">
+                      <div class="reward-list-item-money" style="background-color: #4ecdc4">
+                        <i class="solitude fas fa-thumbs-up"></i>¥ 50
+                      </div>
+                      <time
+                        class="datetime reward-list-item-time"
+                        datetime="2024-01-01T00:00:00+00:00"
+                      ></time>
+                    </div>
+                  </div>
+                  <div class="reward-list-item">
+                    <div class="reward-list-item-name">Z*e</div>
+                    <div class="reward-list-bottom-group">
+                      <div class="reward-list-item-money" style="background-color: #ff6b6b">
+                        <i class="solitude fas fa-heart"></i>¥ 88
+                      </div>
+                      <time
+                        class="datetime reward-list-item-time"
+                        datetime="2023-12-17T00:00:00+00:00"
+                      ></time>
+                    </div>
+                  </div>
+                  <div class="reward-list-item">
+                    <div class="reward-list-item-name">星辰大海</div>
+                    <div class="reward-list-bottom-group">
+                      <div class="reward-list-item-money" style="background-color: #ffd166">
+                        <i class="solitude fas fa-coins"></i>¥ 20.22
+                      </div>
+                      <time
+                        class="datetime reward-list-item-time"
+                        datetime="2023-04-05T00:00:00+00:00"
+                      ></time>
+                    </div>
+                  </div>
+                  <div class="reward-list-item">
+                    <div class="reward-list-item-name">CyberPunk2077</div>
+                    <div class="reward-list-bottom-group">
+                      <div class="reward-list-item-money" style="background-color: #4ecdc4">
+                        <i class="solitude fas fa-thumbs-up"></i>¥ 77.7
+                      </div>
+                      <time
+                        class="datetime reward-list-item-time"
+                        datetime="2023-03-30T00:00:00+00:00"
+                      ></time>
+                    </div>
+                  </div>
+                  <div class="reward-list-item">
+                    <div class="reward-list-item-name">蓝色忧郁</div>
+                    <div class="reward-list-bottom-group">
+                      <div class="reward-list-item-money" style="background-color: #6c5ce7">
+                        <i class="solitude fas fa-star"></i>¥ 5.5
+                      </div>
+                      <time
+                        class="datetime reward-list-item-time"
+                        datetime="2023-02-14T00:00:00+00:00"
+                      ></time>
+                    </div>
+                  </div>
+                  <div class="reward-list-item">
+                    <div class="reward-list-item-name">随风漂泊的云</div>
+                    <div class="reward-list-bottom-group">
+                      <div class="reward-list-item-money" style="background-color: #ff6b6b">
+                        <i class="solitude fas fa-heart"></i>¥ 8.88
+                      </div>
+                      <time
+                        class="datetime reward-list-item-time"
+                        datetime="2023-01-18T00:00:00+00:00"
+                      ></time>
+                    </div>
+                  </div>
+                  <div class="reward-list-item">
+                    <div class="reward-list-item-name">极速光年</div>
+                    <div class="reward-list-bottom-group">
+                      <div class="reward-list-item-money" style="background-color: #ffd166">
+                        <i class="solitude fas fa-coins"></i>¥ 12.12
+                      </div>
+                      <time
+                        class="datetime reward-list-item-time"
+                        datetime="2022-12-28T00:00:00+00:00"
+                      ></time>
+                    </div>
+                  </div>
+                  <div class="reward-list-item">
+                    <div class="reward-list-item-name">l*k</div>
+                    <div class="reward-list-bottom-group">
+                      <div class="reward-list-item-money" style="background-color: #6c5ce7">
+                        <i class="solitude fas fa-star"></i>¥ 10
+                      </div>
+                      <time
+                        class="datetime reward-list-item-time"
+                        datetime="2022-12-14T00:00:00+00:00"
+                      ></time>
+                    </div>
+                  </div>
+                  <div class="reward-list-item">
+                    <div class="reward-list-item-name">夜幕下的行星</div>
+                    <div class="reward-list-bottom-group">
+                      <div class="reward-list-item-money" style="background-color: #4ecdc4">
+                        <i class="solitude fas fa-thumbs-up"></i>¥ 15
+                      </div>
+                      <time
+                        class="datetime reward-list-item-time"
+                        datetime="2022-11-30T00:00:00+00:00"
+                      ></time>
+                    </div>
+                  </div>
+                  <div class="reward-list-item">
+                    <div class="reward-list-item-name">神秘旅人</div>
+                    <div class="reward-list-bottom-group">
+                      <div class="reward-list-item-money" style="background-color: #6c5ce7">
+                        <i class="solitude fas fa-star"></i>¥ 18.8
+                      </div>
+                      <time
+                        class="datetime reward-list-item-time"
+                        datetime="2022-11-11T00:00:00+00:00"
+                      ></time>
+                    </div>
+                  </div>
+                  <div class="reward-list-item">
+                    <div class="reward-list-item-name">匿名*冥</div>
+                    <div class="reward-list-bottom-group">
+                      <div class="reward-list-item-money" style="background-color: #ffd166">
+                        <i class="solitude fas fa-coins"></i>¥ 66
+                      </div>
+                      <time
+                        class="datetime reward-list-item-time"
+                        datetime="2022-11-08T00:00:00+00:00"
+                      ></time>
+                    </div>
+                  </div>
+                  <div class="reward-list-item">
+                    <div class="reward-list-item-name">伴舟先生大霖子</div>
+                    <div class="reward-list-bottom-group">
+                      <div class="reward-list-item-money" style="background-color: #6c5ce7">
+                        <i class="solitude fas fa-star"></i>¥ 4.03
+                      </div>
+                      <time
+                        class="datetime reward-list-item-time"
+                        datetime="2022-10-27T00:00:00+00:00"
+                      ></time>
+                    </div>
+                  </div>
+                  <div class="reward-list-item">
+                    <div class="reward-list-item-name">Magica_0x0</div>
+                    <div class="reward-list-bottom-group">
+                      <div class="reward-list-item-money" style="background-color: #ff6b6b">
+                        <i class="solitude fas fa-heart"></i>¥ 3.36
+                      </div>
+                      <time
+                        class="datetime reward-list-item-time"
+                        datetime="2022-10-07T00:00:00+00:00"
+                      ></time>
+                    </div>
+                  </div>
+                  <div class="reward-list-item">
+                    <div class="reward-list-item-name">疾速k</div>
+                    <div class="reward-list-bottom-group">
+                      <div class="reward-list-item-money" style="background-color: #4ecdc4">
+                        <i class="solitude fas fa-thumbs-up"></i>¥ 50
+                      </div>
+                      <time
+                        class="datetime reward-list-item-time"
+                        datetime="2022-09-20T00:00:00+00:00"
+                      ></time>
+                    </div>
+                  </div>
+                  <div class="reward-list-item">
+                    <div class="reward-list-item-name">黑暗森林</div>
+                    <div class="reward-list-bottom-group">
+                      <div class="reward-list-item-money" style="background-color: #ff6b6b">
+                        <i class="solitude fas fa-heart"></i>¥ 66
+                      </div>
+                      <time
+                        class="datetime reward-list-item-time"
+                        datetime="2022-09-09T00:00:00+00:00"
+                      ></time>
+                    </div>
+                  </div>
+                  <div class="reward-list-item">
+                    <div class="reward-list-item-name">名字就是要短像这样</div>
+                    <div class="reward-list-bottom-group">
+                      <div class="reward-list-item-money" style="background-color: #ffd166">
+                        <i class="solitude fas fa-coins"></i>¥ 3.36
+                      </div>
+                      <time
+                        class="datetime reward-list-item-time"
+                        datetime="2022-08-25T00:00:00+00:00"
+                      ></time>
+                    </div>
+                  </div>
+                  <div class="reward-list-item">
+                    <div class="reward-list-item-name">Leviathan520</div>
+                    <div class="reward-list-bottom-group">
+                      <div class="reward-list-item-money" style="background-color: #4ecdc4">
+                        <i class="solitude fas fa-thumbs-up"></i>¥ 1.34
+                      </div>
+                      <time
+                        class="datetime reward-list-item-time"
+                        datetime="2022-08-23T00:00:00+00:00"
+                      ></time>
+                    </div>
+                  </div>
+                  <div class="reward-list-item">
+                    <div class="reward-list-item-name">托马斯</div>
+                    <div class="reward-list-bottom-group">
+                      <div class="reward-list-item-money" style="background-color: #6c5ce7">
+                        <i class="solitude fas fa-star"></i>¥ 10
+                      </div>
+                      <time
+                        class="datetime reward-list-item-time"
+                        datetime="2022-08-19T00:00:00+00:00"
+                      ></time>
+                    </div>
+                  </div>
+                  <div class="reward-list-item">
+                    <div class="reward-list-item-name">哇是猫猫欸</div>
+                    <div class="reward-list-bottom-group">
+                      <div class="reward-list-item-money" style="background-color: #ff6b6b">
+                        <i class="solitude fas fa-heart"></i>¥ 1.34
+                      </div>
+                      <time
+                        class="datetime reward-list-item-time"
+                        datetime="2022-08-19T00:00:00+00:00"
+                      ></time>
+                    </div>
+                  </div>
+                  <div class="post-reward">
+                    <div class="post-reward" onclick="AddRewardMask()"></div>
+                    <div class="reward-button" title="赞赏作者">
+                      <i class="solitude fas fa-heart"></i>赞赏作者
+                    </div>
+                    <div class="reward-main">
+                      <ul class="reward-all">
+                        <span class="reward-title">感谢您的赞赏</span>
+                        <ul class="reward-group">
+                          <li class="reward-item">
+                            <a
+                              target="_blank"
+                              rel="noopener"
+                              href="https://raw.githubusercontent.com/JonasTech0/Jonas-imgs-240211/main/imagesIMG_2767.png"
+                              ><img
+                                class="post-qr-code-img"
+                                alt="微信"
+                                src="https://raw.githubusercontent.com/JonasTech0/Jonas-imgs-240211/main/imagesIMG_2767.png"
+                                style="border-color: #07c160"
+                            /></a>
+                            <div class="post-qr-code-desc">微信</div>
+                          </li>
+                          <li class="reward-item">
+                            <a
+                              target="_blank"
+                              rel="noopener"
+                              href="https://raw.githubusercontent.com/JonasTech0/Jonas-imgs-240211/main/imagesAli.png"
+                              ><img
+                                class="post-qr-code-img"
+                                alt="支付宝"
+                                src="https://raw.githubusercontent.com/JonasTech0/Jonas-imgs-240211/main/imagesAli.png"
+                                style="border-color: #1677ff"
+                            /></a>
+                            <div class="post-qr-code-desc">支付宝</div>
+                          </li>
+                        </ul>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div class="reward-list-tips">
+                  <p>总金额：¥ 803.91，将全部用于视频和内容的创作。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="aside-content" id="aside-content">
+          <div class="card-widget card-info">
+            <div class="card-content">
+              <div class="card-info-avatar is-center">
+                <div class="top-group">
+                  <div class="sayhi" id="sayhi" onclick="sco.changeWittyWord()"></div>
+                </div>
+              </div>
+              <div class="avatar">
+                <img
+                  alt="头像"
+                  src="https://image.laogou717.com/file/image/blog/1757594391083_黑白.png"
+                />
+                <div class="sticker">
+                  <img
+                    class="sticker-img"
+                    src="https://twikoo-magic.oss-cn-hangzhou.aliyuncs.com/weibo/d_aoteman.png"
+                    alt="心情贴纸"
+                  />
+                </div>
+              </div>
+              <div class="description">这是我的博客 / This is my Blog</div>
+              <div class="bottom-group">
+                <span class="left"
+                  ><div class="name">神烦老狗</div>
+                  <div class="desc">只有迎风，风筝才能飞得更高。</div></span
+                >
+                <div class="social-icons is-center">
+                  <a
+                    class="social-icon"
+                    target="_blank"
+                    rel="noopener"
+                    href="https://github.com/laogou717"
+                    title="Github"
+                    ><i class="solitude fab fa-github"></i></a
+                  ><a
+                    class="social-icon"
+                    target="_blank"
+                    rel="noopener"
+                    href="https://space.bilibili.com/46377861"
+                    title="Bilibili"
+                    ><i class="solitude fab fa-bilibili"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card-widget card-adsense">
+            <ins
+              class="adsbygoogle"
+              style="display: block"
+              data-ad-client="ca-pub-7233788645476299"
+              data-ad-slot="2805175086"
+              hide-unfilled="true"
+              data-ad-format="fluid"
+              data-ad-layout-key="-5x+cm-c-84+ne"
+            ></ins>
+            <script>
+              (adsbygoogle = window.adsbygoogle || []).push({});
+            </script>
+          </div>
+          <div class="sticky_layout">
+            <div class="card-widget card-recent-post">
+              <div class="item-headline">
+                <i class="solitude fas fa-map"></i><span>最近发布</span>
+              </div>
+              <div class="aside-list">
+                <a
+                  class="aside-list-item"
+                  href="/2026/01/22/AI%20era/ChatGPT/chatgpt-go-plus-workaround/"
+                  title="消失的 19.99 刀：ChatGPT Go 计划背后的“降本增效”阳谋"
+                  ><div class="thumbnail">
+                    <img
+                      alt="消失的 19.99 刀：ChatGPT Go 计划背后的“降本增效”阳谋"
+                      src="https://image.laogou717.com/file/image/blog/2024/j3K8Sp0u.jpg"
+                    />
+                  </div>
+                  <div class="content">
+                    <span
+                      class="title"
+                      href="/2026/01/22/AI%20era/ChatGPT/chatgpt-go-plus-workaround/"
+                      title="消失的 19.99 刀：ChatGPT Go 计划背后的“降本增效”阳谋"
+                      >消失的 19.99 刀：ChatGPT Go 计划背后的“降本增效”阳谋</span
+                    ><span
+                      class="categories"
+                      href="/2026/01/22/AI%20era/ChatGPT/chatgpt-go-plus-workaround/"
+                      >AI纪元</span
+                    >
+                  </div></a
+                ><a
+                  class="aside-list-item"
+                  href="/2026/01/22/AI%20era/Claude/claude%20skill/"
+                  title="关于 Skills，知道这些就够了"
+                  ><div class="thumbnail">
+                    <img
+                      alt="关于 Skills，知道这些就够了"
+                      src="https://image.laogou717.com/file/image/blog/2024/d4uvaLUq.jpg"
+                    />
+                  </div>
+                  <div class="content">
+                    <span
+                      class="title"
+                      href="/2026/01/22/AI%20era/Claude/claude%20skill/"
+                      title="关于 Skills，知道这些就够了"
+                      >关于 Skills，知道这些就够了</span
+                    ><span class="categories" href="/2026/01/22/AI%20era/Claude/claude%20skill/"
+                      >AI纪元</span
+                    >
+                  </div></a
+                ><a
+                  class="aside-list-item"
+                  href="/2025/10/28/AI%20era/GPTPLUS/sora2-android-release/"
+                  title="Sora 2 安卓版无水印来袭｜免邀请码直装 + 去水印技巧 + 熊出没 Prompt 实战"
+                  ><div class="thumbnail">
+                    <img
+                      alt="Sora 2 安卓版无水印来袭｜免邀请码直装 + 去水印技巧 + 熊出没 Prompt 实战"
+                      src="https://image.laogou717.com/file/I1ru7ikq.jpg"
+                    />
+                  </div>
+                  <div class="content">
+                    <span
+                      class="title"
+                      href="/2025/10/28/AI%20era/GPTPLUS/sora2-android-release/"
+                      title="Sora 2 安卓版无水印来袭｜免邀请码直装 + 去水印技巧 + 熊出没 Prompt 实战"
+                      >Sora 2 安卓版无水印来袭｜免邀请码直装 + 去水印技巧 + 熊出没 Prompt 实战</span
+                    ><span
+                      class="categories"
+                      href="/2025/10/28/AI%20era/GPTPLUS/sora2-android-release/"
+                      >AI纪元</span
+                    >
+                  </div></a
+                ><a
+                  class="aside-list-item"
+                  href="/2025/10/27/AI%20era/3d-gaussian-splatting-luma/"
+                  title="鸿蒙应用 Remy 刷屏了，但 Luma 早就能做到！全端可畅玩 3D 高斯泼溅技术全解析"
+                  ><div class="thumbnail">
+                    <img
+                      alt="鸿蒙应用 Remy 刷屏了，但 Luma 早就能做到！全端可畅玩 3D 高斯泼溅技术全解析"
+                      src="https://image.laogou717.com/file/4zDZTc1S.jpg"
+                    />
+                  </div>
+                  <div class="content">
+                    <span
+                      class="title"
+                      href="/2025/10/27/AI%20era/3d-gaussian-splatting-luma/"
+                      title="鸿蒙应用 Remy 刷屏了，但 Luma 早就能做到！全端可畅玩 3D 高斯泼溅技术全解析"
+                      >鸿蒙应用 Remy 刷屏了，但 Luma 早就能做到！全端可畅玩 3D
+                      高斯泼溅技术全解析</span
+                    ><span
+                      class="categories"
+                      href="/2025/10/27/AI%20era/3d-gaussian-splatting-luma/"
+                      >AI纪元</span
+                    >
+                  </div></a
+                ><a
+                  class="aside-list-item"
+                  href="/2025/10/03/AI%20era/GPTPLUS/sora2rmvm/"
+                  title="Sora2 如何下载无水印的视频？"
+                  ><div class="thumbnail">
+                    <img
+                      alt="Sora2 如何下载无水印的视频？"
+                      src="https://image.laogou717.com/file/image/blog/2024/PmOX0CTC.jpg"
+                    />
+                  </div>
+                  <div class="content">
+                    <span
+                      class="title"
+                      href="/2025/10/03/AI%20era/GPTPLUS/sora2rmvm/"
+                      title="Sora2 如何下载无水印的视频？"
+                      >Sora2 如何下载无水印的视频？</span
+                    ><span class="categories" href="/2025/10/03/AI%20era/GPTPLUS/sora2rmvm/"
+                      >AI纪元</span
+                    >
+                  </div></a
+                >
+              </div>
+            </div>
+            <div class="card-widget card-tags card-archives card-webinfo card-allinfo">
+              <div class="card-tag-cloud">
+                <a href="/tags/Bookmarklet/">Bookmarklet<sup>1</sup></a
+                ><a href="/tags/%E6%B5%8F%E8%A7%88%E5%99%A8%E5%B0%8F%E4%B9%A6%E7%AD%BE/"
+                  >浏览器小书签<sup>1</sup></a
+                ><a href="/tags/Google/">Google<sup>1</sup></a
+                ><a href="/tags/3D%E9%87%8D%E5%BB%BA/">3D重建<sup>1</sup></a
+                ><a href="/tags/%E9%AB%98%E6%96%AF%E6%B3%BC%E6%BA%85/">高斯泼溅<sup>1</sup></a
+                ><a href="/tags/Luma%E6%95%99%E7%A8%8B/">Luma教程<sup>1</sup></a
+                ><a href="/tags/%E6%89%8B%E6%9C%BA3D%E6%89%AB%E6%8F%8F/">手机3D扫描<sup>1</sup></a
+                ><a href="/tags/AI%E5%BA%94%E7%94%A8/">AI应用<sup>1</sup></a
+                ><a href="/tags/GPT4/">GPT4<sup>2</sup></a
+                ><a href="/tags/Claude3-5/">Claude3.5<sup>2</sup></a
+                ><a href="/tags/Cursor/">Cursor<sup>2</sup></a
+                ><a href="/tags/14%E5%A4%A9Pro%E8%AE%A1%E5%88%92/">14天Pro计划<sup>1</sup></a
+                ><a href="/tags/%E9%A3%9E%E4%B9%A6/">飞书<sup>1</sup></a
+                ><a href="/tags/%E6%96%87%E6%A1%A3%E4%B8%8B%E8%BD%BD/">文档下载<sup>1</sup></a
+                ><a href="/tags/%E6%B5%8F%E8%A7%88%E5%99%A8%E6%89%A9%E5%B1%95/"
+                  >浏览器扩展<sup>1</sup></a
+                ><a href="/tags/ChatGPT/">ChatGPT<sup>2</sup></a
+                ><a href="/tags/OpenAI/">OpenAI<sup>2</sup></a
+                ><a href="/tags/%E8%AE%A2%E9%98%85%E6%8C%87%E5%8D%97/">订阅指南<sup>1</sup></a
+                ><a href="/tags/%E9%81%BF%E5%9D%91/">避坑<sup>1</sup></a
+                ><a href="/tags/%E9%99%8D%E6%9C%AC%E5%A2%9E%E6%95%88/">降本增效<sup>1</sup></a
+                ><a href="/tags/AI-Agent/">AI Agent<sup>1</sup></a
+                ><a href="/tags/Skills/">Skills<sup>1</sup></a
+                ><a href="/tags/MCP/">MCP<sup>2</sup></a
+                ><a href="/tags/%E8%87%AA%E5%8A%A8%E5%8C%96/">自动化<sup>1</sup></a
+                ><a href="/tags/%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7/">效率工具<sup>1</sup></a
+                ><a href="/tags/Deepseek/">Deepseek<sup>4</sup></a
+                ><a href="/tags/API/">API<sup>1</sup></a
+                ><a href="/tags/Ollama/">Ollama<sup>3</sup></a
+                ><a href="/tags/Cherry-Studio/">Cherry Studio<sup>1</sup></a
+                ><a href="/tags/%E7%BF%BB%E8%AF%91/">翻译<sup>1</sup></a
+                ><a href="/tags/%E6%8F%92%E4%BB%B6/">插件<sup>1</sup></a
+                ><a href="/tags/%E8%81%94%E7%BD%91/">联网<sup>1</sup></a
+                ><a href="/tags/%E7%83%AD%E9%97%A8/">热门<sup>5</sup></a
+                ><a href="/tags/DeepSeek-R1/">DeepSeek R1<sup>1</sup></a
+                ><a href="/tags/%E9%83%A8%E7%BD%B2/">部署<sup>3</sup></a
+                ><a href="/tags/%E5%8D%87%E7%BA%A7ChatGPT/">升级ChatGPT<sup>1</sup></a
+                ><a href="/tags/Apple%E7%A4%BC%E5%93%81%E5%8D%A1/">Apple礼品卡<sup>1</sup></a
+                ><a href="/tags/Sora2/">Sora2<sup>2</sup></a
+                ><a href="/tags/Android/">Android<sup>1</sup></a
+                ><a href="/tags/Google-Play/">Google Play<sup>1</sup></a
+                ><a href="/tags/APKPure/">APKPure<sup>1</sup></a
+                ><a href="/tags/%E6%97%A0%E6%B0%B4%E5%8D%B0/">无水印<sup>1</sup></a
+                ><a href="/tags/%E5%8E%BB%E6%B0%B4%E5%8D%B0/">去水印<sup>1</sup></a
+                ><a href="/tags/%E9%82%80%E8%AF%B7%E7%A0%81/">邀请码<sup>1</sup></a
+                ><a href="/tags/%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7/">使用技巧<sup>1</sup></a
+                ><a href="/tags/Sora2%E9%82%80%E8%AF%B7%E7%A0%81/">Sora2邀请码<sup>1</sup></a
+                ><a href="/tags/Sora/">Sora<sup>1</sup></a
+                ><a href="/tags/%E6%8A%93%E5%8C%85%E6%8A%80%E6%9C%AF/">抓包技术<sup>1</sup></a
+                ><a href="/tags/iOS%E5%B7%A5%E5%85%B7/">iOS工具<sup>1</sup></a
+                ><a href="/tags/GPT3-5/">GPT3.5<sup>1</sup></a
+                ><a href="/tags/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE/">开源项目<sup>5</sup></a
+                ><a href="/tags/%E9%80%86%E5%90%91/">逆向<sup>1</sup></a
+                ><a href="/tags/AURORA/">AURORA<sup>1</sup></a
+                ><a href="/tags/%E7%BD%91%E7%AB%99%E6%90%AD%E5%BB%BA/">网站搭建<sup>1</sup></a
+                ><a href="/tags/GitHub/">GitHub<sup>1</sup></a
+                ><a href="/tags/Hexo/">Hexo<sup>1</sup></a
+                ><a href="/tags/%E5%B7%A5%E5%85%B7%E9%9B%86%E6%88%90/">工具集成<sup>1</sup></a
+                ><a href="/tags/OneAPI/">OneAPI<sup>1</sup></a
+                ><a href="/tags/%E6%95%99%E7%A8%8B/">教程<sup>1</sup></a
+                ><a href="/tags/%E5%B0%8F%E7%99%BD/">小白<sup>1</sup></a
+                ><a href="/tags/%E6%A1%8C%E9%9D%A2%E8%B4%BE%E7%BB%B4%E6%96%AF/"
+                  >桌面贾维斯<sup>1</sup></a
+                ><a href="/tags/%E5%BC%80%E6%94%BE%E4%BB%A3%E7%A0%81%E8%A7%A3%E9%87%8A%E5%99%A8/"
+                  >开放代码解释器<sup>1</sup></a
+                ><a href="/tags/Open-Interpreter/">Open-Interpreter<sup>1</sup></a
+                ><a href="/tags/%E5%A4%B4%E9%A1%B6%E5%86%92%E7%81%AB/">头顶冒火<sup>1</sup></a
+                ><a href="/tags/Steam/">Steam<sup>1</sup></a
+                ><a href="/tags/Next-js/">Next.js<sup>1</sup></a
+                ><a href="/tags/%E5%B7%A5%E5%85%B7%E5%BC%80%E5%8F%91/">工具开发<sup>1</sup></a
+                ><a href="/tags/AI/">AI<sup>6</sup></a
+                ><a href="/tags/%E6%95%88%E7%8E%87/">效率<sup>1</sup></a
+                ><a href="/tags/%E5%86%99%E4%BD%9C/">写作<sup>1</sup></a
+                ><a href="/tags/Qwen/">Qwen<sup>2</sup></a
+                ><a href="/tags/Qwen3-Omni/">Qwen3-Omni<sup>1</sup></a
+                ><a href="/tags/%E5%85%A8%E6%A8%A1%E6%80%81/">全模态<sup>1</sup></a
+                ><a href="/tags/Wan2-2-Animate/">Wan2.2-Animate<sup>1</sup></a
+                ><a href="/tags/ComfyUI/">ComfyUI<sup>1</sup></a
+                ><a href="/tags/Heygen/">Heygen<sup>1</sup></a
+                ><a href="/tags/Newbing%E9%95%9C%E5%83%8F/">Newbing镜像<sup>2</sup></a
+                ><a href="/tags/Newbing/">Newbing<sup>2</sup></a
+                ><a href="/tags/%E6%9C%AC%E5%9C%B0%E6%A8%A1%E5%9E%8B/">本地模型<sup>1</sup></a
+                ><a href="/tags/Vercel/">Vercel<sup>1</sup></a
+                ><a href="/tags/dns/">dns<sup>1</sup></a
+                ><a href="/tags/%E5%9B%BD%E5%86%85%E6%8F%90%E9%80%9F/">国内提速<sup>1</sup></a
+                ><a href="/tags/nanobanana/">nanobanana<sup>1</sup></a
+                ><a href="/tags/Gemini-2-0-Flash/">Gemini 2.0 Flash<sup>1</sup></a
+                ><a href="/tags/grok2/">grok2<sup>1</sup></a
+                ><a href="/tags/%E9%A9%AC%E6%96%AF%E5%85%8B/">马斯克<sup>1</sup></a
+                ><a href="/tags/X/">X<sup>1</sup></a
+                ><a href="/tags/Grok/">Grok<sup>1</sup></a
+                ><a href="/tags/%E5%AF%B9%E6%AF%94/">对比<sup>1</sup></a
+                ><a href="/tags/LobeChat/">LobeChat<sup>1</sup></a
+                ><a href="/tags/WebUI/">WebUI<sup>1</sup></a
+                ><a href="/tags/Pr%E6%A8%A1%E6%9D%BF/">Pr模板<sup>1</sup></a
+                ><a href="/tags/%E7%BB%BC%E8%89%BA%E8%8A%B1%E5%AD%97/">综艺花字<sup>1</sup></a
+                ><a href="/tags/%E8%87%AA%E5%88%B6%E7%B4%A0%E6%9D%90/">自制素材<sup>1</sup></a
+                ><a href="/tags/Google-AdSense/">Google AdSense<sup>1</sup></a
+                ><a href="/tags/%E7%AB%99%E7%82%B9%E5%8F%98%E7%8E%B0/">站点变现<sup>1</sup></a
+                ><a href="/tags/%E5%AE%A1%E6%A0%B8%E6%8C%87%E5%8D%97/">审核指南<sup>1</sup></a
+                ><a href="/tags/OpenSpeedy/">OpenSpeedy<sup>1</sup></a
+                ><a href="/tags/%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98/">百度网盘<sup>1</sup></a
+                ><a href="/tags/%E4%B8%8B%E8%BD%BD%E5%8A%A0%E9%80%9F/">下载加速<sup>1</sup></a>
+              </div>
+              <span id="more-tags-btn" onclick="sco.openAllTags()">查看全部</span>
+              <hr />
+              <div class="webinfo">
+                <div class="webinfo-item">
+                  <div class="item-name">文章总数 :</div>
+                  <div class="item-count">48</div>
+                </div>
+                <div class="webinfo-item">
+                  <div class="item-name">建站天数 :</div>
+                  <div class="item-count" id="runtimeshow"></div>
+                </div>
+                <div class="webinfo-item">
+                  <div class="item-name">最后更新 :</div>
+                  <time class="item-count" datetime="2026-01-22T23:24:51.850Z"></time>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+      <footer id="footer">
+        <div id="footer_deal">
+          <a
+            class="deal_link"
+            target="_blank"
+            rel="noopener"
+            href="https://x.com/shenfanlaogou"
+            title="X-Twitter"
+            ><i class="solitude fab fa-x-twitter"></i></a
+          ><a
+            class="deal_link"
+            target="_blank"
+            rel="noopener"
+            href="https://github.com/laogou717"
+            title="Github"
+            ><i class="solitude fab fa-github"></i></a
+          ><a class="deal_link" href="mailto:laogou717@icloud.com" title="Mail"
+            ><i class="solitude far fa-envelope"></i
+          ></a>
+          <div>
+            <div
+              class="nolazyload footer_mini_logo"
+              id="footer_mini_logo"
+              title="返回顶部"
+              onclick="sco.toTop()"
+            >
+              <img
+                src="https://image.laogou717.com/file/image/blog/1757594391083_黑白.png"
+                alt="返回顶部"
+              />
+            </div>
+          </div>
+          <a
+            class="deal_link"
+            target="_blank"
+            rel="noopener"
+            href="https://space.bilibili.com/46377861"
+            title="Bilibili"
+            ><i class="solitude fab fa-bilibili"></i></a
+          ><a
+            class="deal_link"
+            target="_blank"
+            rel="noopener"
+            href="https://v.douyin.com/Q6K-u6RTTmo/"
+            title="Douyin"
+            ><i class="solitude fab fa-tiktok"></i></a
+          ><a
+            class="deal_link"
+            target="_blank"
+            rel="noopener"
+            href="https://www.youtube.com/channel/UCUuwwXFGK8Z3OBrq6PzkmUg"
+            title="YouTube"
+            ><i class="solitude fab fa-youtube"></i
+          ></a>
+        </div>
+        <div>
+          <div id="st-footer">
+            <div class="footer-group">
+              <h3 class="footer-title">导航</h3>
+              <div class="footer-links">
+                <a class="footer-item" href="/archives/" title="归档">归档</a
+                ><a class="footer-item" href="/categories/" title="分类">分类</a
+                ><a class="footer-item" href="/tags/" title="标签">标签</a>
+              </div>
+            </div>
+            <div class="footer-group">
+              <h3 class="footer-title">娱乐</h3>
+              <div class="footer-links">
+                <a class="footer-item" href="/music/" title="音乐馆">音乐馆</a
+                ><a class="footer-item" href="/message/" title="评论">评论</a
+                ><a class="footer-item" href="/gallery/" title="相册">相册</a>
+              </div>
+            </div>
+            <div>
+              <div class="footer-group">
+                <div class="footer-title-group">
+                  <h3 class="footer-title">友链</h3>
+                  <button class="random-friends-btn" onclick="randomLinksList()" title="友链">
+                    <i class="solitude fas fa-arrows-rotate"></i>
+                  </button>
+                </div>
+                <div class="footer-links" id="friend-links-in-footer"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="footer-bar">
+          <div class="footer-bar-links">
+            <div class="footer-bar-left">
+              <div class="copyright">
+                © 2025 - 2026 By&nbsp;<a class="footer-bar-link" href="/" title=""
+                  ><img
+                    class="author-avatar"
+                    src="https://image.laogou717.com/file/image/blog/1757594391083_黑白.png"
+                  />神烦老狗</a
+                >
+              </div>
+              <div class="beian-group">
+                <a
+                  class="footer-bar-link"
+                  target="_blank"
+                  rel="noopener"
+                  href="https://hexo.io/"
+                  title="框架：Hexo"
+                  >框架：Hexo</a
+                ><a
+                  class="footer-bar-link"
+                  target="_blank"
+                  rel="noopener"
+                  href="https://github.com/everfu/hexo-theme-solitude"
+                  title="主题：Solitude"
+                  >主题：Solitude</a
+                >
+              </div>
+            </div>
+            <div>
+              <div class="footer-bar-right">
+                <a class="footer-bar-link" href="/atom.xml" title="">RSS</a
+                ><a class="footer-bar-link" href="/" title=""
+                  ><i class="solitude fas fa-copyright"></i
+                  ><i class="solitude fab fa-creative-commons-by"></i
+                  ><i class="solitude fab fa-creative-commons-nc"></i
+                  ><i class="solitude fab fa-creative-commons-nd"></i></a
+                ><a class="footer-bar-link" href="/" title=""
+                  ><img
+                    src="https://image.laogou717.com/file/image/blog/1757594391083_黑白.png"
+                    alt="神烦老狗"
+                /></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div><div class="comment-barrage needEndHide"></div></div>
+      </footer>
+    </div>
+    <div>
+      <div id="rightMenu">
+        <div class="rightMenu-group rightMenu-small">
+          <div class="rightMenu-item" id="menu-backward">
+            <i class="solitude fas fa-arrow-left"></i>
+          </div>
+          <div class="rightMenu-item" id="menu-forward">
+            <i class="solitude fas fa-arrow-right"></i>
+          </div>
+          <div class="rightMenu-item" id="menu-refresh">
+            <i class="solitude fas fa-arrows-rotate"></i>
+          </div>
+          <div class="rightMenu-item" id="menu-top"><i class="solitude fas fa-arrow-up"></i></div>
+        </div>
+        <div class="rightMenu-group rightMenu-line rightMenuPlugin">
+          <div class="rightMenu-item" id="menu-copytext">
+            <i class="solitude fas fa-clone"></i><span>复制选中文本</span>
+          </div>
+          <div class="rightMenu-item" id="menu-pastetext">
+            <i class="solitude fas fa-clipboard"></i><span>粘贴文本</span>
+          </div>
+          <div class="rightMenu-item" id="menu-commenttext">
+            <i class="solitude fas fa-comment-medical"></i><span>引用到评论</span>
+          </div>
+          <div class="rightMenu-item" id="menu-newwindow">
+            <i class="solitude far fa-window-maximize"></i><span>新窗口打开</span>
+          </div>
+          <div class="rightMenu-item" id="menu-copylink">
+            <i class="solitude fas fa-link"></i><span>复制链接地址</span>
+          </div>
+          <div class="rightMenu-item" id="menu-copyimg">
+            <i class="solitude fas fa-clone"></i><span>复制此图片</span>
+          </div>
+          <div class="rightMenu-item" id="menu-downloadimg">
+            <i class="solitude fas fa-cloud-arrow-down"></i><span>下载此图片</span>
+          </div>
+          <div class="rightMenu-item" id="menu-search">
+            <i class="solitude fas fa-magnifying-glass"></i><span>站内搜索</span>
+          </div>
+          <div class="rightMenu-item" id="menu-music-toggle">
+            <i class="solitude fas fa-play"></i><span>播放音乐</span>
+          </div>
+          <div class="rightMenu-item" id="menu-music-back">
+            <i class="solitude fas fa-backward"></i><span>切换到上一首</span>
+          </div>
+          <div class="rightMenu-item" id="menu-music-forward">
+            <i class="solitude fas fa-forward"></i><span>切换到下一首</span>
+          </div>
+          <div class="rightMenu-item" id="menu-music-copyMusicName">
+            <i class="solitude fas fa-clone"></i><span>复制歌名</span>
+          </div>
+        </div>
+        <div class="rightMenu-group rightMenu-line rightMenuOther">
+          <div class="rightMenu-item" onclick="toRandomPost() || rm.hideRightMenu()">
+            <i class="solitude fas fa-random"></i><span>随机文章</span>
+          </div>
+          <div class="rightMenu-item" onclick="pjax.loadUrl('/categories/') || rm.hideRightMenu()">
+            <i class="solitude fas fa-clone"></i><span>全部分类</span>
+          </div>
+          <div class="rightMenu-item" onclick="pjax.loadUrl('/tags/') || rm.hideRightMenu()">
+            <i class="solitude fas fa-tags"></i><span>全部标签</span>
+          </div>
+        </div>
+        <div class="rightMenu-group rightMenu-line rightMenuOther">
+          <div class="rightMenu-item" id="menu-commentBarrage" onclick="sco.switchCommentBarrage()">
+            <i class="solitude fas fa-comment"></i
+            ><span class="menu-commentBarrage-text">关闭热评</span>
+          </div>
+          <div class="rightMenu-item" id="menu-darkmode" onclick="sco.switchDarkMode()">
+            <i class="solitude fas fa-circle-half-stroke"></i
+            ><span class="menu-darkmode-text">深色模式</span>
+          </div>
+          <div class="rightMenu-item" id="menu-translate">
+            <i class="solitude fas fa-language"></i><span>轉為繁體</span>
+          </div>
+        </div>
+      </div>
+      <div id="rightmenu-mask"></div>
+    </div>
+    <div>
+      <!-- Critical scripts loaded synchronously-->
+      <script src="/js/utils.js?v=3.0.20"></script>
+      <script src="/js/main.js?v=3.0.20"></script>
+      <!-- Non-critical scripts loaded asynchronously-->
+      <script async src="/js/third_party/waterfall.min.js?v=3.0.20"></script>
+      <script src="https://cdn.jsdelivr.net/npm/pjax@0.2.8/pjax.min.js"></script>
+      <!-- Feature-specific scripts loaded asynchronously-->
+      <script defer src="/js/tw_cn.js?v=3.0.20"></script>
+      <!-- UI enhancement scripts-->
+      <script
+        defer
+        src="https://cdn.jsdelivr.net/npm/node-snackbar@0.1.16/dist/snackbar.min.js"
+      ></script>
+      <script
+        defer
+        src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js"
+      ></script>
+      <script src="https://cdn.jsdelivr.net/npm/swiper@11.0.5/swiper-bundle.min.js"></script>
+      <script defer src="/js/post_ai.js?v=3.0.20"></script>
+      <!-- Music player scripts-->
+      <script>
+        var meting_api = "https://meting.qjqq.cn/?server=:server&type=:type&id=:id&auth=:auth&r=:r";
+      </script>
+      <script defer src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script>
+      <script defer src="https://cdn.jsdelivr.net/npm/meting@2.0.1/dist/Meting.min.js"></script>
+      <!-- Cover color processing scripts-->
+      <script
+        defer
+        src="https://cdn.jsdelivr.net/npm/colorthief@2.6.0/dist/color-thief.min.js"
+      ></script>
+      <script defer src="/js/covercolor/local.js?v=3.0.20"></script>
+      <script>
+        window.paceOptions = {
+          restartOnPushState: false,
+        };
+
+        utils.addGlobalFn(
+          "pjaxSend",
+          () => {
+            Pace.restart();
+          },
+          "pace_restart"
+        );
+      </script>
+      <script src="https://cdn.jsdelivr.net/npm/pace-js@1.2.4/pace.min.js"></script>
+      <!-- Search functionality--><!-- Right menu functionality-->
+      <script defer src="/js/right_menu.js?v=3.0.20"></script>
+      <script src="/schedule/schedule.js"></script>
+      <script src="https://open.lightxi.com/unpkg/chinese-lunar@0.1.4/lib/chinese-lunar.js"></script>
+      <script>
+        (function () {
+          if (location.hostname === "www.laogou717.com") {
+            var s = document.createElement("script");
+            s.src = "https://sdk.51.la/js-sdk-pro.min.js";
+            s.async = true;
+            s.charset = "UTF-8";
+            s.id = "LA_COLLECT";
+            s.onload = function () {
+              window.LA && window.LA.init({ id: "3Hp2Kvi3RkL73Zr9", ck: "3Hp2Kvi3RkL73Zr9" });
+            };
+            document.head.appendChild(s);
+          }
+        })();
+      </script>
+      <div class="js-pjax"></div>
+    </div>
+    <script>
+      const links = [
+        { name: "Hexo", link: "https://hexo.io/zh-cn/" },
+        { name: "张洪Heo", link: "https://blog.zhheo.com/" },
+        { name: "Solitude", link: "https://solitude.js.org/" },
+        { name: "美食天堂", link: "https://www.foodparadise.com/" },
+        { name: "旅行家", link: "https://www.traveller.com/" },
+        { name: "摄影部落", link: "https://www.photographytribe.com/" },
+        { name: "科技前沿", link: "https://www.techfrontier.com/" },
+        { name: "时尚潮流", link: "https://www.fashiontrend.com/" },
+        { name: "健康生活", link: "https://www.healthyliving.com/" },
+        { name: "艺术殿堂", link: "https://www.artpalace.com/" },
+        { name: "学无止境", link: "https://www.endlesslearning.com/" },
+        { name: "游戏乐园", link: "https://www.gameparadise.com/" },
+        { name: "Hexo", link: "https://hexo.io/zh-cn/" },
+        { name: "Vercel", link: "https://vercel.com/" },
+        { name: "Node.js", link: "https://nodejs.org/" },
+        { name: "美食地图", link: "https://www.foodmap.com/" },
+        { name: "环游笔记", link: "https://www.travelnotes.com/" },
+        { name: "摄影集", link: "https://www.photobook.com/" },
+        { name: "Steam", link: "https://store.steampowered.com/" },
+        { name: "哔哩哔哩", link: "https://www.bilibili.com/" },
+        { name: "Anime News", link: "https://www.animenewsnetwork.com/" },
+      ];
+      const randomText =
+        "点击前往按钮进入随机一个友链，不保证跳转网站的安全性和可用性。本次随机到的是本站友链：⌈ ${name} ⌋";
+      function travelling() {
+        const link = links[utils.randomNum(links.length)];
+        Snackbar.show({
+          text: randomText.replace(/\$\{name}/, link.name),
+          duration: 8000,
+          pos: "top-center",
+          actionText: "前往",
+          onActionClick: function (element) {
+            element.style.opacity = 0;
+            window.open(link.link, "_blank");
+          },
+        });
+      }
+    </script>
+    <script>
+      function randomLinksList() {
+        const linkcard = document.getElementById("friend-links-in-footer");
+        if (linkcard == null) return;
+
+        let data = "";
+        let linksCopy = [...links];
+        let count = Math.min(3, linksCopy.length);
+
+        for (let i = 0; i < count; i++) {
+          let index = utils.randomNum(linksCopy.length);
+          const { link, name } = linksCopy[index];
+          data += `<a class="footer-item" href="${link}" target="_blank" rel="noopener noreferrer nofollow">${name}</a>`;
+          linksCopy.splice(index, 1);
+        }
+
+        linkcard.innerHTML = data + '<a class="footer-item" href="/links/">更多</a>';
+      }
+    </script>
+    <!-- pjax-->
+    <script>
+      let pjax = null;
+
+      function initPjax() {
+        if (typeof Pjax === "undefined") {
+          console.warn("Pjax is not loaded yet, retrying...");
+          setTimeout(initPjax, 100);
+          return;
+        }
+
+        pjax = new Pjax({
+          elements: 'a:not([target="_blank"])',
+          selectors: [
+            "title",
+            "#body-wrap",
+            "#site-config",
+            'meta[name="description"]',
+            ".js-pjax",
+            'meta[property^="og:"]',
+            "#config-diff",
+            ".rs_show",
+            ".rs_hide",
+          ],
+          cacheBust: false,
+          analytics: true,
+          scrollRestoration: false,
+        });
+
+        // 将 pjax 实例挂载到全局
+        window.pjax = pjax;
+
+        document.querySelectorAll("script[data-pjax]").forEach((item) => {
+          const newScript = document.createElement("script");
+          const content = item.text || item.textContent || item.innerHTML || "";
+          Array.from(item.attributes).forEach((attr) =>
+            newScript.setAttribute(attr.name, attr.value)
+          );
+          newScript.appendChild(document.createTextNode(content));
+          item.parentNode.replaceChild(newScript, item);
+        });
+
+        document.addEventListener("pjax:complete", () => {
+          window.refreshFn();
+
+          document.querySelectorAll("script[data-pjax]").forEach((item) => {
+            const newScript = document.createElement("script");
+            const content = item.text || item.textContent || item.innerHTML || "";
+            Array.from(item.attributes).forEach((attr) =>
+              newScript.setAttribute(attr.name, attr.value)
+            );
+            newScript.appendChild(document.createTextNode(content));
+            item.parentNode.replaceChild(newScript, item);
+          });
+
+          GLOBAL_CONFIG.islazyload && window.lazyLoadInstance.update();
+        });
+
+        document.addEventListener("pjax:error", (e) => {
+          if (e.request.status === 404) {
+            pjax.loadUrl("/404.html");
+          }
+        });
+      }
+
+      // 初始化 Pjax
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", initPjax);
+      } else {
+        initPjax();
+      }
+    </script>
+    <!-- google adsense-->
+    <script
+      async
+      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"
+      onerror="document.querySelectorAll('.google-ads-warp').forEach(i =&gt; i.style.display='none')"
+    ></script>
+    <div id="local-search">
+      <div class="search-dialog">
+        <nav class="search-nav">
+          <span class="search-dialog-title">搜索</span
+          ><button class="search-close-button"><i class="solitude fas fa-xmark"></i></button>
+        </nav>
+        <div class="search-wrap">
+          <div class="search-box">
+            <input
+              class="search-box-input"
+              id="search-input"
+              type="text"
+              autocomplete="off"
+              spellcheck="false"
+              autocorrect="off"
+              autocapitalize="off"
+              placeholder="输入关键词快速查找"
+            />
+          </div>
+          <div id="search-results"><div id="search-hits"></div></div>
+          <div id="search-pagination"></div>
+          <div id="search-tips"></div>
+        </div>
+      </div>
+      <div id="search-mask"></div>
+    </div>
+    <script src="/js/search/local.js?v=3.0.20"></script>
+    <div>
+      <div class="needEndHide" id="nav-music">
+        <div id="nav-music-hoverTips">
+          <i
+            class="music-control-btn fas fa-backward-step"
+            id="music-prev"
+            onclick="sco.musicSkipBack()"
+          ></i
+          ><i
+            class="music-control-btn fas fa-pause"
+            id="music-pause"
+            onclick="sco.musicToggle()"
+          ></i
+          ><i class="music-control-btn fas fa-play" id="music-play" onclick="sco.musicToggle()"></i
+          ><i
+            class="music-control-btn fas fa-forward-step"
+            id="music-next"
+            onclick="sco.musicSkipForward()"
+          ></i>
+        </div>
+        <meting-js
+          id="8792942606"
+          server="netease"
+          type="playlist"
+          mutex="true"
+          preload="none"
+          theme="var(--efu-main)"
+          data-lrctype="0"
+          order="random"
+          volume="0.8"
+        ></meting-js>
+      </div>
+    </div>
+  </body>
+</html>
+<script>
+  const posts = [
+    "2026/01/22/AI era/ChatGPT/chatgpt-go-plus-workaround/",
+    "2026/01/22/AI era/Claude/claude skill/",
+    "2025/10/28/AI era/GPTPLUS/sora2-android-release/",
+    "2025/10/27/AI era/3d-gaussian-splatting-luma/",
+    "2025/10/03/AI era/GPTPLUS/sora2rmvm/",
+    "2025/09/30/干货/GitHub/网盘加速/",
+    "2025/09/30/AI era/GPTPLUS/sora2/",
+    "2025/09/25/AI era/GPTPLUS/GPT4/",
+    "2025/09/22/AI era/Wan/Qwen3-Omni-使用全攻略/",
+    "2025/09/21/AI era/Wan/Wan2.2-Animate/",
+    "2025/09/20/干货/飞书文档下载/",
+    "2025/09/19/note/2025/google-adsense-guide/",
+    "2025/09/14/AI era/Github/steamcovr/",
+    "2025/09/14/公告/Malfunction/",
+    "2025/09/09/AI era/google/nona-banana-free/",
+    "2025/03/05/AI era/Github/MCP/",
+    "2025/02/18/AI era/grok/grokvsdeepseek/",
+    "2025/02/16/AI era/Deepseek/deepseek-Full-Blood-Online/",
+    "2025/02/10/AI era/Deepseek/DeepseekTranslate/",
+    "2025/02/09/AI era/Deepseek/DeepseekAPI/",
+    "2025/02/09/AI era/Deepseek/ollama/",
+    "2024/11/19/AI era/grok/grok2/",
+    "2024/09/26/AI era/Github/vscode-md-diy/",
+    "2024/08/23/AI era/cursor/",
+    "2024/08/05/note/2024/2024-08-06/",
+    "2024/07/30/AI era/Github/Hexo/",
+    "2024/05/14/book/",
+    "2024/05/01/note/2024/2024-05-02/",
+    "2024/04/13/AI era/Github/OneAPI/",
+    "2024/04/06/AI era/Github/Freegpt35/",
+    "2024/04/05/AI era/Github/freeAPI/",
+    "2024/03/21/note/2024/2024-03-22/",
+    "2024/03/21/note/2024/2024-03-21/",
+    "2024/02/29/AI era/deploy/Vercel/",
+    "2024/02/28/AI era/hermchats/",
+    "2024/02/27/AI era/deploy/One-Code/",
+    "2024/02/10/note/2024/2024-02-10/",
+    "2024/02/09/note/2024/2024-02-09/",
+    "2024/02/08/note/2024/2024-02-08/",
+    "2024/02/07/note/2024/2024-02-07/",
+    "2024/02/06/AI era/bing/newbing/",
+    "2024/02/06/note/2024/2024-02-06/",
+    "2024/02/05/AI era/bing/Vercel/",
+    "2024/01/13/AI era/Github/Open-Interpreter/",
+    "2023/10/27/AI era/amaze/Heygen/",
+    "2023/10/26/AI era/mirror/LobeChat/",
+    "2023/03/26/AI era/TBug/dingtalk/",
+    "2021/12/23/AI era/montage/zyhz/",
+  ];
+  function toRandomPost() {
+    const randomPost = posts[Math.floor(Math.random() * posts.length)];
+    pjax.loadUrl(GLOBAL_CONFIG.root + randomPost);
+  }
+</script>
